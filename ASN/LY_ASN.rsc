@@ -1,5 +1,5 @@
 # ASN Information in LY.
-# Last Updated: UTC 2026-11-04 04:11:59
+# Last Updated: UTC 2026-12-29 10:33:16
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LY ASN list"
@@ -18,6 +18,7 @@
 :do { add list=LY_ASN range=329090 } on-error={}
 :do { add list=LY_ASN range=328200 } on-error={}
 :do { add list=LY_ASN range=328073 } on-error={}
+:do { add list=LY_ASN range=329798 } on-error={}
 :do { add list=LY_ASN range=329472 } on-error={}
 :do { add list=LY_ASN range=329297 } on-error={}
 :do { add list=LY_ASN range=329252 } on-error={}

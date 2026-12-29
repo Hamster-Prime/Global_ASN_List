@@ -1,5 +1,5 @@
 # ASN Information in DZ.
-# Last Updated: UTC 2026-11-04 04:12:00
+# Last Updated: UTC 2026-12-29 10:33:17
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading DZ ASN list"
@@ -14,3 +14,4 @@
 :do { add list=DZ_ASN range=327712 } on-error={}
 :do { add list=DZ_ASN range=21391 } on-error={}
 :do { add list=DZ_ASN range=16214 } on-error={}
+:do { add list=DZ_ASN range=217861 } on-error={}

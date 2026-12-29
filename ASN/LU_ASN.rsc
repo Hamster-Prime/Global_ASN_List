@@ -1,20 +1,20 @@
 # ASN Information in LU.
-# Last Updated: UTC 2026-11-04 04:10:12
+# Last Updated: UTC 2026-12-29 10:31:29
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LU ASN list"
 /routing filter num-list
 :do { add list=LU_ASN range=199524 } on-error={}
 :do { add list=LU_ASN range=56665 } on-error={}
-:do { add list=LU_ASN range=199839 } on-error={}
 :do { add list=LU_ASN range=12684 } on-error={}
-:do { add list=LU_ASN range=34655 } on-error={}
+:do { add list=LU_ASN range=199839 } on-error={}
 :do { add list=LU_ASN range=29467 } on-error={}
 :do { add list=LU_ASN range=6661 } on-error={}
 :do { add list=LU_ASN range=8632 } on-error={}
 :do { add list=LU_ASN range=15965 } on-error={}
 :do { add list=LU_ASN range=198290 } on-error={}
 :do { add list=LU_ASN range=2602 } on-error={}
+:do { add list=LU_ASN range=34655 } on-error={}
 :do { add list=LU_ASN range=9008 } on-error={}
 :do { add list=LU_ASN range=24611 } on-error={}
 :do { add list=LU_ASN range=44295 } on-error={}
@@ -23,29 +23,29 @@
 :do { add list=LU_ASN range=213216 } on-error={}
 :do { add list=LU_ASN range=206610 } on-error={}
 :do { add list=LU_ASN range=25273 } on-error={}
-:do { add list=LU_ASN range=208374 } on-error={}
+:do { add list=LU_ASN range=60391 } on-error={}
 :do { add list=LU_ASN range=210834 } on-error={}
-:do { add list=LU_ASN range=50754 } on-error={}
 :do { add list=LU_ASN range=204403 } on-error={}
 :do { add list=LU_ASN range=204279 } on-error={}
+:do { add list=LU_ASN range=201043 } on-error={}
 :do { add list=LU_ASN range=34683 } on-error={}
 :do { add list=LU_ASN range=204025 } on-error={}
+:do { add list=LU_ASN range=50754 } on-error={}
+:do { add list=LU_ASN range=214418 } on-error={}
 :do { add list=LU_ASN range=198095 } on-error={}
 :do { add list=LU_ASN range=197869 } on-error={}
-:do { add list=LU_ASN range=15814 } on-error={}
 :do { add list=LU_ASN range=47944 } on-error={}
 :do { add list=LU_ASN range=25094 } on-error={}
-:do { add list=LU_ASN range=214418 } on-error={}
 :do { add list=LU_ASN range=212630 } on-error={}
 :do { add list=LU_ASN range=211999 } on-error={}
-:do { add list=LU_ASN range=201043 } on-error={}
+:do { add list=LU_ASN range=210872 } on-error={}
+:do { add list=LU_ASN range=60497 } on-error={}
 :do { add list=LU_ASN range=211018 } on-error={}
 :do { add list=LU_ASN range=203143 } on-error={}
 :do { add list=LU_ASN range=202438 } on-error={}
 :do { add list=LU_ASN range=201973 } on-error={}
-:do { add list=LU_ASN range=210872 } on-error={}
-:do { add list=LU_ASN range=60497 } on-error={}
 :do { add list=LU_ASN range=60725 } on-error={}
+:do { add list=LU_ASN range=208374 } on-error={}
 :do { add list=LU_ASN range=203055 } on-error={}
 :do { add list=LU_ASN range=5577 } on-error={}
 :do { add list=LU_ASN range=51497 } on-error={}
@@ -54,10 +54,10 @@
 :do { add list=LU_ASN range=210103 } on-error={}
 :do { add list=LU_ASN range=209333 } on-error={}
 :do { add list=LU_ASN range=61327 } on-error={}
-:do { add list=LU_ASN range=60391 } on-error={}
 :do { add list=LU_ASN range=211093 } on-error={}
 :do { add list=LU_ASN range=20501 } on-error={}
-:do { add list=LU_ASN range=202422 } on-error={}
+:do { add list=LU_ASN range=200331 } on-error={}
+:do { add list=LU_ASN range=15814 } on-error={}
 :do { add list=LU_ASN range=62285 } on-error={}
 :do { add list=LU_ASN range=60752 } on-error={}
 :do { add list=LU_ASN range=60288 } on-error={}
@@ -65,10 +65,12 @@
 :do { add list=LU_ASN range=51405 } on-error={}
 :do { add list=LU_ASN range=47137 } on-error={}
 :do { add list=LU_ASN range=44708 } on-error={}
+:do { add list=LU_ASN range=43719 } on-error={}
 :do { add list=LU_ASN range=43375 } on-error={}
 :do { add list=LU_ASN range=42848 } on-error={}
 :do { add list=LU_ASN range=35446 } on-error={}
 :do { add list=LU_ASN range=25367 } on-error={}
+:do { add list=LU_ASN range=219444 } on-error={}
 :do { add list=LU_ASN range=215667 } on-error={}
 :do { add list=LU_ASN range=214004 } on-error={}
 :do { add list=LU_ASN range=213785 } on-error={}
@@ -76,16 +78,16 @@
 :do { add list=LU_ASN range=211435 } on-error={}
 :do { add list=LU_ASN range=210559 } on-error={}
 :do { add list=LU_ASN range=210145 } on-error={}
-:do { add list=LU_ASN range=207870 } on-error={}
-:do { add list=LU_ASN range=207845 } on-error={}
 :do { add list=LU_ASN range=206504 } on-error={}
 :do { add list=LU_ASN range=204803 } on-error={}
 :do { add list=LU_ASN range=204299 } on-error={}
 :do { add list=LU_ASN range=203944 } on-error={}
 :do { add list=LU_ASN range=203398 } on-error={}
+:do { add list=LU_ASN range=202422 } on-error={}
 :do { add list=LU_ASN range=201740 } on-error={}
+:do { add list=LU_ASN range=201441 } on-error={}
 :do { add list=LU_ASN range=201187 } on-error={}
-:do { add list=LU_ASN range=200331 } on-error={}
+:do { add list=LU_ASN range=200949 } on-error={}
 :do { add list=LU_ASN range=200126 } on-error={}
 :do { add list=LU_ASN range=199245 } on-error={}
 :do { add list=LU_ASN range=197415 } on-error={}
@@ -95,18 +97,17 @@
 :do { add list=LU_ASN range=57644 } on-error={}
 :do { add list=LU_ASN range=57231 } on-error={}
 :do { add list=LU_ASN range=51966 } on-error={}
-:do { add list=LU_ASN range=43719 } on-error={}
 :do { add list=LU_ASN range=41589 } on-error={}
 :do { add list=LU_ASN range=34769 } on-error={}
 :do { add list=LU_ASN range=3347 } on-error={}
-:do { add list=LU_ASN range=219444 } on-error={}
 :do { add list=LU_ASN range=21179 } on-error={}
 :do { add list=LU_ASN range=211719 } on-error={}
+:do { add list=LU_ASN range=209305 } on-error={}
+:do { add list=LU_ASN range=207870 } on-error={}
+:do { add list=LU_ASN range=207845 } on-error={}
 :do { add list=LU_ASN range=206722 } on-error={}
 :do { add list=LU_ASN range=203793 } on-error={}
 :do { add list=LU_ASN range=201554 } on-error={}
-:do { add list=LU_ASN range=201441 } on-error={}
-:do { add list=LU_ASN range=200949 } on-error={}
 :do { add list=LU_ASN range=200617 } on-error={}
 :do { add list=LU_ASN range=15780 } on-error={}
 :do { add list=LU_ASN range=214587 } on-error={}

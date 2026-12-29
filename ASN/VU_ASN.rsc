@@ -1,16 +1,16 @@
 # ASN Information in VU.
-# Last Updated: UTC 2026-11-04 04:11:24
+# Last Updated: UTC 2026-12-29 10:32:41
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading VU ASN list"
 /routing filter num-list
+:do { add list=VU_ASN range=23959 } on-error={}
 :do { add list=VU_ASN range=45495 } on-error={}
 :do { add list=VU_ASN range=9249 } on-error={}
 :do { add list=VU_ASN range=43357 } on-error={}
 :do { add list=VU_ASN range=136996 } on-error={}
 :do { add list=VU_ASN range=133383 } on-error={}
 :do { add list=VU_ASN range=45935 } on-error={}
-:do { add list=VU_ASN range=23959 } on-error={}
 :do { add list=VU_ASN range=132797 } on-error={}
 :do { add list=VU_ASN range=132429 } on-error={}
 :do { add list=VU_ASN range=132254 } on-error={}

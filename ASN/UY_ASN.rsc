@@ -1,5 +1,5 @@
 # ASN Information in UY.
-# Last Updated: UTC 2026-11-04 04:11:44
+# Last Updated: UTC 2026-12-29 10:33:00
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading UY ASN list"
@@ -7,12 +7,14 @@
 :do { add list=UY_ASN range=6057 } on-error={}
 :do { add list=UY_ASN range=28001 } on-error={}
 :do { add list=UY_ASN range=61455 } on-error={}
-:do { add list=UY_ASN range=52224 } on-error={}
 :do { add list=UY_ASN range=27750 } on-error={}
+:do { add list=UY_ASN range=52224 } on-error={}
 :do { add list=UY_ASN range=20255 } on-error={}
 :do { add list=UY_ASN range=19422 } on-error={}
 :do { add list=UY_ASN range=28000 } on-error={}
 :do { add list=UY_ASN range=52366 } on-error={}
+:do { add list=UY_ASN range=27913 } on-error={}
+:do { add list=UY_ASN range=264845 } on-error={}
 :do { add list=UY_ASN range=1797 } on-error={}
 :do { add list=UY_ASN range=14234 } on-error={}
 :do { add list=UY_ASN range=61447 } on-error={}
@@ -24,7 +26,6 @@
 :do { add list=UY_ASN range=273004 } on-error={}
 :do { add list=UY_ASN range=273002 } on-error={}
 :do { add list=UY_ASN range=266886 } on-error={}
-:do { add list=UY_ASN range=264845 } on-error={}
 :do { add list=UY_ASN range=20002 } on-error={}
 :do { add list=UY_ASN range=274313 } on-error={}
 :do { add list=UY_ASN range=274238 } on-error={}

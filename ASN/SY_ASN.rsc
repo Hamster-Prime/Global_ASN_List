@@ -1,15 +1,17 @@
 # ASN Information in SY.
-# Last Updated: UTC 2026-11-04 04:11:04
+# Last Updated: UTC 2026-12-29 10:32:21
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SY ASN list"
 /routing filter num-list
 :do { add list=SY_ASN range=214707 } on-error={}
+:do { add list=SY_ASN range=203862 } on-error={}
 :do { add list=SY_ASN range=29386 } on-error={}
 :do { add list=SY_ASN range=29256 } on-error={}
 :do { add list=SY_ASN range=216472 } on-error={}
-:do { add list=SY_ASN range=48065 } on-error={}
 :do { add list=SY_ASN range=201550 } on-error={}
+:do { add list=SY_ASN range=48065 } on-error={}
 :do { add list=SY_ASN range=213812 } on-error={}
 :do { add list=SY_ASN range=210557 } on-error={}
 :do { add list=SY_ASN range=197842 } on-error={}
+:do { add list=SY_ASN range=218994 } on-error={}

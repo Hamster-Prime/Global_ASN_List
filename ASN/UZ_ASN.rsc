@@ -1,5 +1,5 @@
 # ASN Information in UZ.
-# Last Updated: UTC 2026-11-04 04:11:10
+# Last Updated: UTC 2026-12-29 10:32:26
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading UZ ASN list"
@@ -12,22 +12,28 @@
 :do { add list=UZ_ASN range=39568 } on-error={}
 :do { add list=UZ_ASN range=12365 } on-error={}
 :do { add list=UZ_ASN range=43268 } on-error={}
+:do { add list=UZ_ASN range=218052 } on-error={}
 :do { add list=UZ_ASN range=202660 } on-error={}
 :do { add list=UZ_ASN range=8193 } on-error={}
 :do { add list=UZ_ASN range=58254 } on-error={}
 :do { add list=UZ_ASN range=43647 } on-error={}
-:do { add list=UZ_ASN range=210519 } on-error={}
+:do { add list=UZ_ASN range=213029 } on-error={}
 :do { add list=UZ_ASN range=61106 } on-error={}
+:do { add list=UZ_ASN range=59668 } on-error={}
 :do { add list=UZ_ASN range=57764 } on-error={}
+:do { add list=UZ_ASN range=51508 } on-error={}
 :do { add list=UZ_ASN range=43533 } on-error={}
 :do { add list=UZ_ASN range=42017 } on-error={}
+:do { add list=UZ_ASN range=35682 } on-error={}
 :do { add list=UZ_ASN range=31492 } on-error={}
 :do { add list=UZ_ASN range=31203 } on-error={}
 :do { add list=UZ_ASN range=215028 } on-error={}
-:do { add list=UZ_ASN range=213029 } on-error={}
 :do { add list=UZ_ASN range=212082 } on-error={}
+:do { add list=UZ_ASN range=210519 } on-error={}
 :do { add list=UZ_ASN range=210390 } on-error={}
+:do { add list=UZ_ASN range=205635 } on-error={}
 :do { add list=UZ_ASN range=203912 } on-error={}
+:do { add list=UZ_ASN range=202436 } on-error={}
 :do { add list=UZ_ASN range=197984 } on-error={}
 :do { add list=UZ_ASN range=197661 } on-error={}
 :do { add list=UZ_ASN range=64466 } on-error={}
@@ -35,13 +41,11 @@
 :do { add list=UZ_ASN range=61263 } on-error={}
 :do { add list=UZ_ASN range=61019 } on-error={}
 :do { add list=UZ_ASN range=59706 } on-error={}
-:do { add list=UZ_ASN range=59668 } on-error={}
 :do { add list=UZ_ASN range=59454 } on-error={}
 :do { add list=UZ_ASN range=58330 } on-error={}
 :do { add list=UZ_ASN range=57975 } on-error={}
 :do { add list=UZ_ASN range=57016 } on-error={}
 :do { add list=UZ_ASN range=56419 } on-error={}
-:do { add list=UZ_ASN range=51508 } on-error={}
 :do { add list=UZ_ASN range=51503 } on-error={}
 :do { add list=UZ_ASN range=50792 } on-error={}
 :do { add list=UZ_ASN range=50729 } on-error={}
@@ -60,12 +64,16 @@
 :do { add list=UZ_ASN range=41177 } on-error={}
 :do { add list=UZ_ASN range=39231 } on-error={}
 :do { add list=UZ_ASN range=39032 } on-error={}
-:do { add list=UZ_ASN range=35682 } on-error={}
 :do { add list=UZ_ASN range=35326 } on-error={}
 :do { add list=UZ_ASN range=29385 } on-error={}
 :do { add list=UZ_ASN range=25389 } on-error={}
 :do { add list=UZ_ASN range=219358 } on-error={}
 :do { add list=UZ_ASN range=219269 } on-error={}
+:do { add list=UZ_ASN range=218948 } on-error={}
+:do { add list=UZ_ASN range=218946 } on-error={}
+:do { add list=UZ_ASN range=218934 } on-error={}
+:do { add list=UZ_ASN range=218364 } on-error={}
+:do { add list=UZ_ASN range=218260 } on-error={}
 :do { add list=UZ_ASN range=216261 } on-error={}
 :do { add list=UZ_ASN range=216087 } on-error={}
 :do { add list=UZ_ASN range=216023 } on-error={}
@@ -74,6 +82,7 @@
 :do { add list=UZ_ASN range=215237 } on-error={}
 :do { add list=UZ_ASN range=215222 } on-error={}
 :do { add list=UZ_ASN range=214694 } on-error={}
+:do { add list=UZ_ASN range=214444 } on-error={}
 :do { add list=UZ_ASN range=214414 } on-error={}
 :do { add list=UZ_ASN range=213963 } on-error={}
 :do { add list=UZ_ASN range=213951 } on-error={}
@@ -91,14 +100,17 @@
 :do { add list=UZ_ASN range=209078 } on-error={}
 :do { add list=UZ_ASN range=209033 } on-error={}
 :do { add list=UZ_ASN range=208870 } on-error={}
+:do { add list=UZ_ASN range=208831 } on-error={}
+:do { add list=UZ_ASN range=208192 } on-error={}
+:do { add list=UZ_ASN range=207898 } on-error={}
 :do { add list=UZ_ASN range=207154 } on-error={}
 :do { add list=UZ_ASN range=205640 } on-error={}
-:do { add list=UZ_ASN range=205635 } on-error={}
+:do { add list=UZ_ASN range=205455 } on-error={}
 :do { add list=UZ_ASN range=205273 } on-error={}
+:do { add list=UZ_ASN range=204839 } on-error={}
 :do { add list=UZ_ASN range=204336 } on-error={}
 :do { add list=UZ_ASN range=203553 } on-error={}
 :do { add list=UZ_ASN range=202763 } on-error={}
-:do { add list=UZ_ASN range=202436 } on-error={}
 :do { add list=UZ_ASN range=202175 } on-error={}
 :do { add list=UZ_ASN range=201772 } on-error={}
 :do { add list=UZ_ASN range=201767 } on-error={}
@@ -108,4 +120,6 @@
 :do { add list=UZ_ASN range=199528 } on-error={}
 :do { add list=UZ_ASN range=198946 } on-error={}
 :do { add list=UZ_ASN range=198601 } on-error={}
+:do { add list=UZ_ASN range=197779 } on-error={}
 :do { add list=UZ_ASN range=197504 } on-error={}
+:do { add list=UZ_ASN range=209239 } on-error={}

@@ -1,5 +1,5 @@
 # ASN Information in SD.
-# Last Updated: UTC 2026-11-04 04:12:03
+# Last Updated: UTC 2026-12-29 10:33:19
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SD ASN list"
@@ -8,8 +8,8 @@
 :do { add list=SD_ASN range=33788 } on-error={}
 :do { add list=SD_ASN range=36998 } on-error={}
 :do { add list=SD_ASN range=37211 } on-error={}
-:do { add list=SD_ASN range=36972 } on-error={}
 :do { add list=SD_ASN range=329344 } on-error={}
+:do { add list=SD_ASN range=36972 } on-error={}
 :do { add list=SD_ASN range=328824 } on-error={}
 :do { add list=SD_ASN range=328381 } on-error={}
 :do { add list=SD_ASN range=327881 } on-error={}

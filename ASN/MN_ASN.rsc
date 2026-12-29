@@ -1,5 +1,5 @@
 # ASN Information in MN.
-# Last Updated: UTC 2026-11-04 04:09:45
+# Last Updated: UTC 2026-12-29 10:31:03
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading MN ASN list"
@@ -9,10 +9,10 @@
 :do { add list=MN_ASN range=139089 } on-error={}
 :do { add list=MN_ASN range=17882 } on-error={}
 :do { add list=MN_ASN range=9484 } on-error={}
-:do { add list=MN_ASN range=56301 } on-error={}
 :do { add list=MN_ASN range=58439 } on-error={}
 :do { add list=MN_ASN range=10076 } on-error={}
 :do { add list=MN_ASN range=9934 } on-error={}
+:do { add list=MN_ASN range=56301 } on-error={}
 :do { add list=MN_ASN range=142539 } on-error={}
 :do { add list=MN_ASN range=133453 } on-error={}
 :do { add list=MN_ASN range=10219 } on-error={}
@@ -36,6 +36,7 @@
 :do { add list=MN_ASN range=135033 } on-error={}
 :do { add list=MN_ASN range=134356 } on-error={}
 :do { add list=MN_ASN range=134074 } on-error={}
+:do { add list=MN_ASN range=133851 } on-error={}
 :do { add list=MN_ASN range=10109 } on-error={}
 :do { add list=MN_ASN range=63962 } on-error={}
 :do { add list=MN_ASN range=58598 } on-error={}
@@ -54,5 +55,4 @@
 :do { add list=MN_ASN range=139650 } on-error={}
 :do { add list=MN_ASN range=137982 } on-error={}
 :do { add list=MN_ASN range=136936 } on-error={}
-:do { add list=MN_ASN range=133851 } on-error={}
 :do { add list=MN_ASN range=131240 } on-error={}

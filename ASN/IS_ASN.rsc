@@ -1,5 +1,5 @@
 # ASN Information in IS.
-# Last Updated: UTC 2026-11-04 04:10:22
+# Last Updated: UTC 2026-12-29 10:31:38
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading IS ASN list"
@@ -10,17 +10,17 @@
 :do { add list=IS_ASN range=56704 } on-error={}
 :do { add list=IS_ASN range=25509 } on-error={}
 :do { add list=IS_ASN range=35834 } on-error={}
-:do { add list=IS_ASN range=200651 } on-error={}
 :do { add list=IS_ASN range=30818 } on-error={}
+:do { add list=IS_ASN range=200651 } on-error={}
 :do { add list=IS_ASN range=48685 } on-error={}
 :do { add list=IS_ASN range=214215 } on-error={}
 :do { add list=IS_ASN range=44275 } on-error={}
 :do { add list=IS_ASN range=1850 } on-error={}
 :do { add list=IS_ASN range=47828 } on-error={}
 :do { add list=IS_ASN range=39472 } on-error={}
+:do { add list=IS_ASN range=29689 } on-error={}
 :do { add list=IS_ASN range=51896 } on-error={}
 :do { add list=IS_ASN range=43892 } on-error={}
-:do { add list=IS_ASN range=29689 } on-error={}
 :do { add list=IS_ASN range=24743 } on-error={}
 :do { add list=IS_ASN range=211757 } on-error={}
 :do { add list=IS_ASN range=206010 } on-error={}
@@ -36,7 +36,7 @@
 :do { add list=IS_ASN range=44644 } on-error={}
 :do { add list=IS_ASN range=39532 } on-error={}
 :do { add list=IS_ASN range=31441 } on-error={}
-:do { add list=IS_ASN range=31236 } on-error={}
+:do { add list=IS_ASN range=219430 } on-error={}
 :do { add list=IS_ASN range=215823 } on-error={}
 :do { add list=IS_ASN range=214144 } on-error={}
 :do { add list=IS_ASN range=212926 } on-error={}
@@ -57,14 +57,15 @@
 :do { add list=IS_ASN range=44925 } on-error={}
 :do { add list=IS_ASN range=44515 } on-error={}
 :do { add list=IS_ASN range=34678 } on-error={}
+:do { add list=IS_ASN range=31236 } on-error={}
 :do { add list=IS_ASN range=29348 } on-error={}
 :do { add list=IS_ASN range=25244 } on-error={}
-:do { add list=IS_ASN range=219430 } on-error={}
 :do { add list=IS_ASN range=216293 } on-error={}
 :do { add list=IS_ASN range=216017 } on-error={}
 :do { add list=IS_ASN range=215608 } on-error={}
 :do { add list=IS_ASN range=214185 } on-error={}
 :do { add list=IS_ASN range=212771 } on-error={}
+:do { add list=IS_ASN range=21268 } on-error={}
 :do { add list=IS_ASN range=211815 } on-error={}
 :do { add list=IS_ASN range=211734 } on-error={}
 :do { add list=IS_ASN range=210747 } on-error={}
