@@ -1,5 +1,5 @@
 # ASN Information in CO.
-# Last Updated: UTC 2026-12-29 10:32:54
+# Last Updated: UTC 2026-12-30 04:23:42
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CO ASN list"
@@ -12,8 +12,8 @@
 :do { add list=CO_ASN range=262191 } on-error={}
 :do { add list=CO_ASN range=13489 } on-error={}
 :do { add list=CO_ASN range=3816 } on-error={}
-:do { add list=CO_ASN range=14080 } on-error={}
 :do { add list=CO_ASN range=262186 } on-error={}
+:do { add list=CO_ASN range=14080 } on-error={}
 :do { add list=CO_ASN range=273103 } on-error={}
 :do { add list=CO_ASN range=19429 } on-error={}
 :do { add list=CO_ASN range=266698 } on-error={}
@@ -103,7 +103,6 @@
 :do { add list=CO_ASN range=27989 } on-error={}
 :do { add list=CO_ASN range=27941 } on-error={}
 :do { add list=CO_ASN range=27855 } on-error={}
-:do { add list=CO_ASN range=275071 } on-error={}
 :do { add list=CO_ASN range=274982 } on-error={}
 :do { add list=CO_ASN range=274947 } on-error={}
 :do { add list=CO_ASN range=274889 } on-error={}
@@ -153,6 +152,7 @@
 :do { add list=CO_ASN range=27731 } on-error={}
 :do { add list=CO_ASN range=27650 } on-error={}
 :do { add list=CO_ASN range=275109 } on-error={}
+:do { add list=CO_ASN range=275071 } on-error={}
 :do { add list=CO_ASN range=275065 } on-error={}
 :do { add list=CO_ASN range=275037 } on-error={}
 :do { add list=CO_ASN range=275001 } on-error={}
@@ -164,6 +164,7 @@
 :do { add list=CO_ASN range=274891 } on-error={}
 :do { add list=CO_ASN range=274882 } on-error={}
 :do { add list=CO_ASN range=274880 } on-error={}
+:do { add list=CO_ASN range=274320 } on-error={}
 :do { add list=CO_ASN range=274310 } on-error={}
 :do { add list=CO_ASN range=274299 } on-error={}
 :do { add list=CO_ASN range=274282 } on-error={}
@@ -287,7 +288,6 @@
 :do { add list=CO_ASN range=274883 } on-error={}
 :do { add list=CO_ASN range=274879 } on-error={}
 :do { add list=CO_ASN range=274325 } on-error={}
-:do { add list=CO_ASN range=274320 } on-error={}
 :do { add list=CO_ASN range=274316 } on-error={}
 :do { add list=CO_ASN range=274254 } on-error={}
 :do { add list=CO_ASN range=274248 } on-error={}

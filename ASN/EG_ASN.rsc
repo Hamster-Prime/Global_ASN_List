@@ -1,5 +1,5 @@
 # ASN Information in EG.
-# Last Updated: UTC 2026-12-29 10:33:15
+# Last Updated: UTC 2026-12-30 04:24:02
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading EG ASN list"

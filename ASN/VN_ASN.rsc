@@ -1,5 +1,5 @@
 # ASN Information in VN.
-# Last Updated: UTC 2026-12-29 10:30:53
+# Last Updated: UTC 2026-12-30 04:21:56
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading VN ASN list"

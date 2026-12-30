@@ -1,5 +1,5 @@
 # ASN Information in TW.
-# Last Updated: UTC 2026-12-29 10:30:51
+# Last Updated: UTC 2026-12-30 04:21:54
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading TW ASN list"
@@ -41,6 +41,7 @@
 :do { add list=TW_ASN range=17709 } on-error={}
 :do { add list=TW_ASN range=7483 } on-error={}
 :do { add list=TW_ASN range=131584 } on-error={}
+:do { add list=TW_ASN range=63906 } on-error={}
 :do { add list=TW_ASN range=17809 } on-error={}
 :do { add list=TW_ASN range=150768 } on-error={}
 :do { add list=TW_ASN range=63897 } on-error={}
@@ -53,7 +54,6 @@
 :do { add list=TW_ASN range=9915 } on-error={}
 :do { add list=TW_ASN range=9681 } on-error={}
 :do { add list=TW_ASN range=7656 } on-error={}
-:do { add list=TW_ASN range=63906 } on-error={}
 :do { add list=TW_ASN range=212358 } on-error={}
 :do { add list=TW_ASN range=17413 } on-error={}
 :do { add list=TW_ASN range=152626 } on-error={}
@@ -78,7 +78,6 @@
 :do { add list=TW_ASN range=133375 } on-error={}
 :do { add list=TW_ASN range=131666 } on-error={}
 :do { add list=TW_ASN range=131645 } on-error={}
-:do { add list=TW_ASN range=131273 } on-error={}
 :do { add list=TW_ASN range=7532 } on-error={}
 :do { add list=TW_ASN range=55789 } on-error={}
 :do { add list=TW_ASN range=38845 } on-error={}
@@ -91,6 +90,7 @@
 :do { add list=TW_ASN range=17716 } on-error={}
 :do { add list=TW_ASN range=131638 } on-error={}
 :do { add list=TW_ASN range=131605 } on-error={}
+:do { add list=TW_ASN range=131273 } on-error={}
 :do { add list=TW_ASN range=7533 } on-error={}
 :do { add list=TW_ASN range=18042 } on-error={}
 :do { add list=TW_ASN range=1659 } on-error={}

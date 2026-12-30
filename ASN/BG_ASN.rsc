@@ -1,5 +1,5 @@
 # ASN Information in BG.
-# Last Updated: UTC 2026-12-29 10:31:49
+# Last Updated: UTC 2026-12-30 04:22:45
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading BG ASN list"

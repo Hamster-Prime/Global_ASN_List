@@ -1,5 +1,5 @@
 # ASN Information in BN.
-# Last Updated: UTC 2026-12-29 10:31:07
+# Last Updated: UTC 2026-12-30 04:22:09
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading BN ASN list"

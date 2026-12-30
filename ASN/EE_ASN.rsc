@@ -1,5 +1,5 @@
 # ASN Information in EE.
-# Last Updated: UTC 2026-12-29 10:32:01
+# Last Updated: UTC 2026-12-30 04:22:57
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading EE ASN list"
@@ -36,6 +36,7 @@
 :do { add list=EE_ASN range=216253 } on-error={}
 :do { add list=EE_ASN range=208367 } on-error={}
 :do { add list=EE_ASN range=205504 } on-error={}
+:do { add list=EE_ASN range=63286 } on-error={}
 :do { add list=EE_ASN range=62248 } on-error={}
 :do { add list=EE_ASN range=49604 } on-error={}
 :do { add list=EE_ASN range=42300 } on-error={}
@@ -54,8 +55,6 @@
 :do { add list=EE_ASN range=211156 } on-error={}
 :do { add list=EE_ASN range=209554 } on-error={}
 :do { add list=EE_ASN range=201601 } on-error={}
-:do { add list=EE_ASN range=12757 } on-error={}
-:do { add list=EE_ASN range=63286 } on-error={}
 :do { add list=EE_ASN range=62406 } on-error={}
 :do { add list=EE_ASN range=60608 } on-error={}
 :do { add list=EE_ASN range=57196 } on-error={}
@@ -127,6 +126,7 @@
 :do { add list=EE_ASN range=197354 } on-error={}
 :do { add list=EE_ASN range=197289 } on-error={}
 :do { add list=EE_ASN range=197060 } on-error={}
+:do { add list=EE_ASN range=12757 } on-error={}
 :do { add list=EE_ASN range=12293 } on-error={}
 :do { add list=EE_ASN range=61328 } on-error={}
 :do { add list=EE_ASN range=61254 } on-error={}
@@ -196,6 +196,7 @@
 :do { add list=EE_ASN range=218288 } on-error={}
 :do { add list=EE_ASN range=217964 } on-error={}
 :do { add list=EE_ASN range=214976 } on-error={}
+:do { add list=EE_ASN range=214759 } on-error={}
 :do { add list=EE_ASN range=214630 } on-error={}
 :do { add list=EE_ASN range=209916 } on-error={}
 :do { add list=EE_ASN range=208076 } on-error={}

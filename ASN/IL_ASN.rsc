@@ -1,5 +1,5 @@
 # ASN Information in IL.
-# Last Updated: UTC 2026-12-29 10:32:16
+# Last Updated: UTC 2026-12-30 04:23:10
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading IL ASN list"
@@ -259,6 +259,7 @@
 :do { add list=IL_ASN range=218872 } on-error={}
 :do { add list=IL_ASN range=218870 } on-error={}
 :do { add list=IL_ASN range=218269 } on-error={}
+:do { add list=IL_ASN range=218121 } on-error={}
 :do { add list=IL_ASN range=218027 } on-error={}
 :do { add list=IL_ASN range=217990 } on-error={}
 :do { add list=IL_ASN range=216429 } on-error={}

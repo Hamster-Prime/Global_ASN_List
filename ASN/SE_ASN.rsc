@@ -1,5 +1,5 @@
 # ASN Information in SE.
-# Last Updated: UTC 2026-12-29 10:31:34
+# Last Updated: UTC 2026-12-30 04:22:32
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SE ASN list"
@@ -69,6 +69,7 @@
 :do { add list=SE_ASN range=20514 } on-error={}
 :do { add list=SE_ASN range=61282 } on-error={}
 :do { add list=SE_ASN range=59702 } on-error={}
+:do { add list=SE_ASN range=52005 } on-error={}
 :do { add list=SE_ASN range=49079 } on-error={}
 :do { add list=SE_ASN range=24668 } on-error={}
 :do { add list=SE_ASN range=214503 } on-error={}
@@ -77,13 +78,12 @@
 :do { add list=SE_ASN range=206774 } on-error={}
 :do { add list=SE_ASN range=204179 } on-error={}
 :do { add list=SE_ASN range=57773 } on-error={}
-:do { add list=SE_ASN range=52005 } on-error={}
 :do { add list=SE_ASN range=49292 } on-error={}
-:do { add list=SE_ASN range=206170 } on-error={}
 :do { add list=SE_ASN range=13214 } on-error={}
 :do { add list=SE_ASN range=58317 } on-error={}
 :do { add list=SE_ASN range=21485 } on-error={}
 :do { add list=SE_ASN range=213593 } on-error={}
+:do { add list=SE_ASN range=206170 } on-error={}
 :do { add list=SE_ASN range=205966 } on-error={}
 :do { add list=SE_ASN range=198093 } on-error={}
 :do { add list=SE_ASN range=8769 } on-error={}

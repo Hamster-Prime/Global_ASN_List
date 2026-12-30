@@ -1,5 +1,5 @@
 # ASN Information in AM.
-# Last Updated: UTC 2026-12-29 10:32:33
+# Last Updated: UTC 2026-12-30 04:23:24
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading AM ASN list"
@@ -8,6 +8,7 @@
 :do { add list=AM_ASN range=12297 } on-error={}
 :do { add list=AM_ASN range=49800 } on-error={}
 :do { add list=AM_ASN range=43733 } on-error={}
+:do { add list=AM_ASN range=49418 } on-error={}
 :do { add list=AM_ASN range=214729 } on-error={}
 :do { add list=AM_ASN range=215102 } on-error={}
 :do { add list=AM_ASN range=201986 } on-error={}
