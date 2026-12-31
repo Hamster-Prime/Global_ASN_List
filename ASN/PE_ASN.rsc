@@ -1,5 +1,5 @@
 # ASN Information in PE.
-# Last Updated: UTC 2026-12-30 04:23:43
+# Last Updated: UTC 2026-12-31 04:34:46
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading PE ASN list"
@@ -18,9 +18,9 @@
 :do { add list=PE_ASN range=273067 } on-error={}
 :do { add list=PE_ASN range=64146 } on-error={}
 :do { add list=PE_ASN range=266757 } on-error={}
-:do { add list=PE_ASN range=270068 } on-error={}
 :do { add list=PE_ASN range=265691 } on-error={}
 :do { add list=PE_ASN range=262210 } on-error={}
+:do { add list=PE_ASN range=270068 } on-error={}
 :do { add list=PE_ASN range=27843 } on-error={}
 :do { add list=PE_ASN range=272836 } on-error={}
 :do { add list=PE_ASN range=269826 } on-error={}
@@ -41,11 +41,11 @@
 :do { add list=PE_ASN range=272979 } on-error={}
 :do { add list=PE_ASN range=272004 } on-error={}
 :do { add list=PE_ASN range=271868 } on-error={}
+:do { add list=PE_ASN range=273950 } on-error={}
 :do { add list=PE_ASN range=273934 } on-error={}
 :do { add list=PE_ASN range=273914 } on-error={}
 :do { add list=PE_ASN range=272059 } on-error={}
 :do { add list=PE_ASN range=270082 } on-error={}
-:do { add list=PE_ASN range=273950 } on-error={}
 :do { add list=PE_ASN range=270012 } on-error={}
 :do { add list=PE_ASN range=269981 } on-error={}
 :do { add list=PE_ASN range=269843 } on-error={}
@@ -87,7 +87,6 @@
 :do { add list=PE_ASN range=262168 } on-error={}
 :do { add list=PE_ASN range=64114 } on-error={}
 :do { add list=PE_ASN range=61482 } on-error={}
-:do { add list=PE_ASN range=27809 } on-error={}
 :do { add list=PE_ASN range=274976 } on-error={}
 :do { add list=PE_ASN range=274949 } on-error={}
 :do { add list=PE_ASN range=274912 } on-error={}
@@ -134,6 +133,7 @@
 :do { add list=PE_ASN range=61485 } on-error={}
 :do { add list=PE_ASN range=52278 } on-error={}
 :do { add list=PE_ASN range=28032 } on-error={}
+:do { add list=PE_ASN range=27809 } on-error={}
 :do { add list=PE_ASN range=275107 } on-error={}
 :do { add list=PE_ASN range=275014 } on-error={}
 :do { add list=PE_ASN range=274972 } on-error={}

@@ -1,5 +1,5 @@
 # ASN Information in NZ.
-# Last Updated: UTC 2026-12-30 04:23:27
+# Last Updated: UTC 2026-12-31 04:34:25
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading NZ ASN list"
@@ -23,9 +23,9 @@
 :do { add list=NZ_ASN range=4768 } on-error={}
 :do { add list=NZ_ASN range=45267 } on-error={}
 :do { add list=NZ_ASN range=17492 } on-error={}
-:do { add list=NZ_ASN range=4771 } on-error={}
 :do { add list=NZ_ASN range=45637 } on-error={}
 :do { add list=NZ_ASN range=151336 } on-error={}
+:do { add list=NZ_ASN range=4771 } on-error={}
 :do { add list=NZ_ASN range=24183 } on-error={}
 :do { add list=NZ_ASN range=55785 } on-error={}
 :do { add list=NZ_ASN range=136964 } on-error={}
@@ -43,8 +43,8 @@
 :do { add list=NZ_ASN range=18015 } on-error={}
 :do { add list=NZ_ASN range=132255 } on-error={}
 :do { add list=NZ_ASN range=58666 } on-error={}
-:do { add list=NZ_ASN range=9303 } on-error={}
 :do { add list=NZ_ASN range=56683 } on-error={}
+:do { add list=NZ_ASN range=9303 } on-error={}
 :do { add list=NZ_ASN range=9245 } on-error={}
 :do { add list=NZ_ASN range=132857 } on-error={}
 :do { add list=NZ_ASN range=45809 } on-error={}
@@ -86,13 +86,13 @@
 :do { add list=NZ_ASN range=132347 } on-error={}
 :do { add list=NZ_ASN range=38881 } on-error={}
 :do { add list=NZ_ASN range=17435 } on-error={}
+:do { add list=NZ_ASN range=152657 } on-error={}
 :do { add list=NZ_ASN range=137267 } on-error={}
 :do { add list=NZ_ASN range=136990 } on-error={}
 :do { add list=NZ_ASN range=133370 } on-error={}
 :do { add list=NZ_ASN range=132692 } on-error={}
 :do { add list=NZ_ASN range=45475 } on-error={}
 :do { add list=NZ_ASN range=38437 } on-error={}
-:do { add list=NZ_ASN range=152657 } on-error={}
 :do { add list=NZ_ASN range=141226 } on-error={}
 :do { add list=NZ_ASN range=136797 } on-error={}
 :do { add list=NZ_ASN range=136463 } on-error={}
@@ -157,6 +157,7 @@
 :do { add list=NZ_ASN range=24005 } on-error={}
 :do { add list=NZ_ASN range=23905 } on-error={}
 :do { add list=NZ_ASN range=199243 } on-error={}
+:do { add list=NZ_ASN range=198501 } on-error={}
 :do { add list=NZ_ASN range=18378 } on-error={}
 :do { add list=NZ_ASN range=18199 } on-error={}
 :do { add list=NZ_ASN range=153850 } on-error={}
@@ -436,7 +437,6 @@
 :do { add list=NZ_ASN range=10110 } on-error={}
 :do { add list=NZ_ASN range=205810 } on-error={}
 :do { add list=NZ_ASN range=201517 } on-error={}
-:do { add list=NZ_ASN range=198501 } on-error={}
 :do { add list=NZ_ASN range=153036 } on-error={}
 :do { add list=NZ_ASN range=151642 } on-error={}
 :do { add list=NZ_ASN range=138465 } on-error={}

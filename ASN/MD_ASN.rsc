@@ -1,19 +1,19 @@
 # ASN Information in MD.
-# Last Updated: UTC 2026-12-30 04:22:58
+# Last Updated: UTC 2026-12-31 04:33:48
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading MD ASN list"
 /routing filter num-list
 :do { add list=MD_ASN range=60602 } on-error={}
-:do { add list=MD_ASN range=1547 } on-error={}
 :do { add list=MD_ASN range=8926 } on-error={}
+:do { add list=MD_ASN range=1547 } on-error={}
 :do { add list=MD_ASN range=25454 } on-error={}
 :do { add list=MD_ASN range=39279 } on-error={}
 :do { add list=MD_ASN range=25455 } on-error={}
 :do { add list=MD_ASN range=43289 } on-error={}
 :do { add list=MD_ASN range=9199 } on-error={}
-:do { add list=MD_ASN range=31252 } on-error={}
 :do { add list=MD_ASN range=200019 } on-error={}
+:do { add list=MD_ASN range=31252 } on-error={}
 :do { add list=MD_ASN range=15836 } on-error={}
 :do { add list=MD_ASN range=35346 } on-error={}
 :do { add list=MD_ASN range=50084 } on-error={}
@@ -22,6 +22,7 @@
 :do { add list=MD_ASN range=39798 } on-error={}
 :do { add list=MD_ASN range=62013 } on-error={}
 :do { add list=MD_ASN range=43925 } on-error={}
+:do { add list=MD_ASN range=218245 } on-error={}
 :do { add list=MD_ASN range=43588 } on-error={}
 :do { add list=MD_ASN range=48506 } on-error={}
 :do { add list=MD_ASN range=25129 } on-error={}
@@ -29,7 +30,6 @@
 :do { add list=MD_ASN range=51056 } on-error={}
 :do { add list=MD_ASN range=42424 } on-error={}
 :do { add list=MD_ASN range=34529 } on-error={}
-:do { add list=MD_ASN range=218245 } on-error={}
 :do { add list=MD_ASN range=50704 } on-error={}
 :do { add list=MD_ASN range=50138 } on-error={}
 :do { add list=MD_ASN range=44388 } on-error={}

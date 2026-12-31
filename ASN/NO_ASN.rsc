@@ -1,5 +1,5 @@
 # ASN Information in NO.
-# Last Updated: UTC 2026-12-30 04:22:33
+# Last Updated: UTC 2026-12-31 04:33:17
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading NO ASN list"
@@ -64,7 +64,6 @@
 :do { add list=NO_ASN range=212765 } on-error={}
 :do { add list=NO_ASN range=204785 } on-error={}
 :do { add list=NO_ASN range=8841 } on-error={}
-:do { add list=NO_ASN range=8478 } on-error={}
 :do { add list=NO_ASN range=60278 } on-error={}
 :do { add list=NO_ASN range=59978 } on-error={}
 :do { add list=NO_ASN range=59720 } on-error={}
@@ -98,6 +97,7 @@
 :do { add list=NO_ASN range=201454 } on-error={}
 :do { add list=NO_ASN range=199990 } on-error={}
 :do { add list=NO_ASN range=197212 } on-error={}
+:do { add list=NO_ASN range=8478 } on-error={}
 :do { add list=NO_ASN range=8264 } on-error={}
 :do { add list=NO_ASN range=64424 } on-error={}
 :do { add list=NO_ASN range=64401 } on-error={}

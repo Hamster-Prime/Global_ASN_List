@@ -1,5 +1,5 @@
 # ASN Information in SK.
-# Last Updated: UTC 2026-12-30 04:22:50
+# Last Updated: UTC 2026-12-31 04:33:38
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SK ASN list"
@@ -59,9 +59,9 @@
 :do { add list=SK_ASN range=214087 } on-error={}
 :do { add list=SK_ASN range=50881 } on-error={}
 :do { add list=SK_ASN range=61424 } on-error={}
-:do { add list=SK_ASN range=60296 } on-error={}
 :do { add list=SK_ASN range=49659 } on-error={}
 :do { add list=SK_ASN range=216083 } on-error={}
+:do { add list=SK_ASN range=60296 } on-error={}
 :do { add list=SK_ASN range=57801 } on-error={}
 :do { add list=SK_ASN range=57716 } on-error={}
 :do { add list=SK_ASN range=56572 } on-error={}

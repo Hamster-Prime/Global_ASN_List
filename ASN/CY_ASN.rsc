@@ -1,5 +1,5 @@
 # ASN Information in CY.
-# Last Updated: UTC 2026-12-30 04:22:59
+# Last Updated: UTC 2026-12-31 04:33:50
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CY ASN list"
@@ -56,6 +56,7 @@
 :do { add list=CY_ASN range=201978 } on-error={}
 :do { add list=CY_ASN range=199631 } on-error={}
 :do { add list=CY_ASN range=198461 } on-error={}
+:do { add list=CY_ASN range=198268 } on-error={}
 :do { add list=CY_ASN range=197646 } on-error={}
 :do { add list=CY_ASN range=15504 } on-error={}
 :do { add list=CY_ASN range=60590 } on-error={}
@@ -137,7 +138,6 @@
 :do { add list=CY_ASN range=199206 } on-error={}
 :do { add list=CY_ASN range=199053 } on-error={}
 :do { add list=CY_ASN range=198336 } on-error={}
-:do { add list=CY_ASN range=198268 } on-error={}
 :do { add list=CY_ASN range=198065 } on-error={}
 :do { add list=CY_ASN range=197785 } on-error={}
 :do { add list=CY_ASN range=197675 } on-error={}

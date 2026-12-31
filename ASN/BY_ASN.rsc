@@ -1,5 +1,5 @@
 # ASN Information in BY.
-# Last Updated: UTC 2026-12-30 04:22:43
+# Last Updated: UTC 2026-12-31 04:33:30
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading BY ASN list"
@@ -15,10 +15,9 @@
 :do { add list=BY_ASN range=56740 } on-error={}
 :do { add list=BY_ASN range=21274 } on-error={}
 :do { add list=BY_ASN range=208407 } on-error={}
-:do { add list=BY_ASN range=60591 } on-error={}
 :do { add list=BY_ASN range=31143 } on-error={}
 :do { add list=BY_ASN range=205820 } on-error={}
-:do { add list=BY_ASN range=50929 } on-error={}
+:do { add list=BY_ASN range=60591 } on-error={}
 :do { add list=BY_ASN range=33973 } on-error={}
 :do { add list=BY_ASN range=21305 } on-error={}
 :do { add list=BY_ASN range=202387 } on-error={}
@@ -29,6 +28,7 @@
 :do { add list=BY_ASN range=60367 } on-error={}
 :do { add list=BY_ASN range=57184 } on-error={}
 :do { add list=BY_ASN range=51365 } on-error={}
+:do { add list=BY_ASN range=50929 } on-error={}
 :do { add list=BY_ASN range=50685 } on-error={}
 :do { add list=BY_ASN range=50590 } on-error={}
 :do { add list=BY_ASN range=50176 } on-error={}

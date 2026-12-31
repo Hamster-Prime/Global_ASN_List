@@ -1,5 +1,5 @@
 # ASN Information in ZM.
-# Last Updated: UTC 2026-12-30 04:24:18
+# Last Updated: UTC 2026-12-31 04:35:29
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading ZM ASN list"
@@ -8,12 +8,12 @@
 :do { add list=ZM_ASN range=36962 } on-error={}
 :do { add list=ZM_ASN range=37287 } on-error={}
 :do { add list=ZM_ASN range=7420 } on-error={}
-:do { add list=ZM_ASN range=328427 } on-error={}
 :do { add list=ZM_ASN range=36959 } on-error={}
 :do { add list=ZM_ASN range=329383 } on-error={}
 :do { add list=ZM_ASN range=328665 } on-error={}
 :do { add list=ZM_ASN range=328646 } on-error={}
 :do { add list=ZM_ASN range=328570 } on-error={}
+:do { add list=ZM_ASN range=328427 } on-error={}
 :do { add list=ZM_ASN range=328420 } on-error={}
 :do { add list=ZM_ASN range=327904 } on-error={}
 :do { add list=ZM_ASN range=37532 } on-error={}

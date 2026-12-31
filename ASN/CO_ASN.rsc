@@ -1,5 +1,5 @@
 # ASN Information in CO.
-# Last Updated: UTC 2026-12-30 04:23:42
+# Last Updated: UTC 2026-12-31 04:34:44
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CO ASN list"
@@ -12,8 +12,8 @@
 :do { add list=CO_ASN range=262191 } on-error={}
 :do { add list=CO_ASN range=13489 } on-error={}
 :do { add list=CO_ASN range=3816 } on-error={}
-:do { add list=CO_ASN range=262186 } on-error={}
 :do { add list=CO_ASN range=14080 } on-error={}
+:do { add list=CO_ASN range=262186 } on-error={}
 :do { add list=CO_ASN range=273103 } on-error={}
 :do { add list=CO_ASN range=19429 } on-error={}
 :do { add list=CO_ASN range=266698 } on-error={}
@@ -53,6 +53,7 @@
 :do { add list=CO_ASN range=272988 } on-error={}
 :do { add list=CO_ASN range=271903 } on-error={}
 :do { add list=CO_ASN range=267834 } on-error={}
+:do { add list=CO_ASN range=266860 } on-error={}
 :do { add list=CO_ASN range=14867 } on-error={}
 :do { add list=CO_ASN range=5722 } on-error={}
 :do { add list=CO_ASN range=27810 } on-error={}
@@ -61,7 +62,6 @@
 :do { add list=CO_ASN range=270035 } on-error={}
 :do { add list=CO_ASN range=270031 } on-error={}
 :do { add list=CO_ASN range=267869 } on-error={}
-:do { add list=CO_ASN range=266860 } on-error={}
 :do { add list=CO_ASN range=265705 } on-error={}
 :do { add list=CO_ASN range=264646 } on-error={}
 :do { add list=CO_ASN range=52488 } on-error={}
@@ -105,7 +105,6 @@
 :do { add list=CO_ASN range=27855 } on-error={}
 :do { add list=CO_ASN range=274982 } on-error={}
 :do { add list=CO_ASN range=274947 } on-error={}
-:do { add list=CO_ASN range=274889 } on-error={}
 :do { add list=CO_ASN range=274284 } on-error={}
 :do { add list=CO_ASN range=274268 } on-error={}
 :do { add list=CO_ASN range=274164 } on-error={}
@@ -162,6 +161,7 @@
 :do { add list=CO_ASN range=274941 } on-error={}
 :do { add list=CO_ASN range=274934 } on-error={}
 :do { add list=CO_ASN range=274891 } on-error={}
+:do { add list=CO_ASN range=274889 } on-error={}
 :do { add list=CO_ASN range=274882 } on-error={}
 :do { add list=CO_ASN range=274880 } on-error={}
 :do { add list=CO_ASN range=274320 } on-error={}
@@ -224,6 +224,7 @@
 :do { add list=CO_ASN range=271851 } on-error={}
 :do { add list=CO_ASN range=271829 } on-error={}
 :do { add list=CO_ASN range=271825 } on-error={}
+:do { add list=CO_ASN range=270030 } on-error={}
 :do { add list=CO_ASN range=270020 } on-error={}
 :do { add list=CO_ASN range=270003 } on-error={}
 :do { add list=CO_ASN range=269986 } on-error={}
@@ -336,7 +337,6 @@
 :do { add list=CO_ASN range=271792 } on-error={}
 :do { add list=CO_ASN range=271789 } on-error={}
 :do { add list=CO_ASN range=270062 } on-error={}
-:do { add list=CO_ASN range=270030 } on-error={}
 :do { add list=CO_ASN range=270028 } on-error={}
 :do { add list=CO_ASN range=270018 } on-error={}
 :do { add list=CO_ASN range=269999 } on-error={}

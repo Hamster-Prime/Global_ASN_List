@@ -1,5 +1,5 @@
 # ASN Information in MY.
-# Last Updated: UTC 2026-12-30 04:22:06
+# Last Updated: UTC 2026-12-31 04:32:41
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading MY ASN list"
@@ -8,13 +8,13 @@
 :do { add list=MY_ASN range=9930 } on-error={}
 :do { add list=MY_ASN range=38182 } on-error={}
 :do { add list=MY_ASN range=4788 } on-error={}
-:do { add list=MY_ASN range=142631 } on-error={}
 :do { add list=MY_ASN range=55720 } on-error={}
+:do { add list=MY_ASN range=142631 } on-error={}
 :do { add list=MY_ASN range=56109 } on-error={}
 :do { add list=MY_ASN range=9534 } on-error={}
 :do { add list=MY_ASN range=4818 } on-error={}
-:do { add list=MY_ASN range=132376 } on-error={}
 :do { add list=MY_ASN range=132372 } on-error={}
+:do { add list=MY_ASN range=132376 } on-error={}
 :do { add list=MY_ASN range=136749 } on-error={}
 :do { add list=MY_ASN range=56286 } on-error={}
 :do { add list=MY_ASN range=45960 } on-error={}

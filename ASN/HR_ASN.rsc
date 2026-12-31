@@ -1,5 +1,5 @@
 # ASN Information in HR.
-# Last Updated: UTC 2026-12-30 04:22:47
+# Last Updated: UTC 2026-12-31 04:33:35
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading HR ASN list"
@@ -65,6 +65,7 @@
 :do { add list=HR_ASN range=35225 } on-error={}
 :do { add list=HR_ASN range=28862 } on-error={}
 :do { add list=HR_ASN range=25328 } on-error={}
+:do { add list=HR_ASN range=219274 } on-error={}
 :do { add list=HR_ASN range=219108 } on-error={}
 :do { add list=HR_ASN range=218759 } on-error={}
 :do { add list=HR_ASN range=218649 } on-error={}
@@ -132,7 +133,6 @@
 :do { add list=HR_ASN range=25365 } on-error={}
 :do { add list=HR_ASN range=25277 } on-error={}
 :do { add list=HR_ASN range=25045 } on-error={}
-:do { add list=HR_ASN range=219274 } on-error={}
 :do { add list=HR_ASN range=218431 } on-error={}
 :do { add list=HR_ASN range=215916 } on-error={}
 :do { add list=HR_ASN range=214724 } on-error={}

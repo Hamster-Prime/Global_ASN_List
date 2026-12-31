@@ -1,5 +1,5 @@
 # ASN Information in VE.
-# Last Updated: UTC 2026-12-30 04:23:44
+# Last Updated: UTC 2026-12-31 04:34:47
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading VE ASN list"
@@ -10,17 +10,17 @@
 :do { add list=VE_ASN range=272102 } on-error={}
 :do { add list=VE_ASN range=267809 } on-error={}
 :do { add list=VE_ASN range=21826 } on-error={}
-:do { add list=VE_ASN range=273890 } on-error={}
 :do { add list=VE_ASN range=269832 } on-error={}
+:do { add list=VE_ASN range=273890 } on-error={}
 :do { add list=VE_ASN range=8048 } on-error={}
 :do { add list=VE_ASN range=27717 } on-error={}
 :do { add list=VE_ASN range=269730 } on-error={}
 :do { add list=VE_ASN range=273843 } on-error={}
+:do { add list=VE_ASN range=8053 } on-error={}
 :do { add list=VE_ASN range=272809 } on-error={}
 :do { add list=VE_ASN range=264628 } on-error={}
 :do { add list=VE_ASN range=263767 } on-error={}
 :do { add list=VE_ASN range=11562 } on-error={}
-:do { add list=VE_ASN range=8053 } on-error={}
 :do { add list=VE_ASN range=6306 } on-error={}
 :do { add list=VE_ASN range=269946 } on-error={}
 :do { add list=VE_ASN range=272122 } on-error={}
@@ -46,7 +46,6 @@
 :do { add list=VE_ASN range=274160 } on-error={}
 :do { add list=VE_ASN range=274117 } on-error={}
 :do { add list=VE_ASN range=274092 } on-error={}
-:do { add list=VE_ASN range=273093 } on-error={}
 :do { add list=VE_ASN range=273024 } on-error={}
 :do { add list=VE_ASN range=272871 } on-error={}
 :do { add list=VE_ASN range=272865 } on-error={}
@@ -70,8 +69,10 @@
 :do { add list=VE_ASN range=274050 } on-error={}
 :do { add list=VE_ASN range=273203 } on-error={}
 :do { add list=VE_ASN range=273173 } on-error={}
+:do { add list=VE_ASN range=273093 } on-error={}
 :do { add list=VE_ASN range=273090 } on-error={}
 :do { add list=VE_ASN range=272955 } on-error={}
+:do { add list=VE_ASN range=272855 } on-error={}
 :do { add list=VE_ASN range=272814 } on-error={}
 :do { add list=VE_ASN range=272134 } on-error={}
 :do { add list=VE_ASN range=272119 } on-error={}
@@ -113,7 +114,6 @@
 :do { add list=VE_ASN range=272951 } on-error={}
 :do { add list=VE_ASN range=272907 } on-error={}
 :do { add list=VE_ASN range=272864 } on-error={}
-:do { add list=VE_ASN range=272855 } on-error={}
 :do { add list=VE_ASN range=272854 } on-error={}
 :do { add list=VE_ASN range=272018 } on-error={}
 :do { add list=VE_ASN range=271904 } on-error={}
@@ -133,6 +133,7 @@
 :do { add list=VE_ASN range=263771 } on-error={}
 :do { add list=VE_ASN range=263701 } on-error={}
 :do { add list=VE_ASN range=262176 } on-error={}
+:do { add list=VE_ASN range=20312 } on-error={}
 :do { add list=VE_ASN range=61471 } on-error={}
 :do { add list=VE_ASN range=3496 } on-error={}
 :do { add list=VE_ASN range=27890 } on-error={}
@@ -143,6 +144,7 @@
 :do { add list=VE_ASN range=275077 } on-error={}
 :do { add list=VE_ASN range=275070 } on-error={}
 :do { add list=VE_ASN range=275068 } on-error={}
+:do { add list=VE_ASN range=275063 } on-error={}
 :do { add list=VE_ASN range=275061 } on-error={}
 :do { add list=VE_ASN range=275046 } on-error={}
 :do { add list=VE_ASN range=275004 } on-error={}
@@ -151,6 +153,7 @@
 :do { add list=VE_ASN range=274892 } on-error={}
 :do { add list=VE_ASN range=274874 } on-error={}
 :do { add list=VE_ASN range=274849 } on-error={}
+:do { add list=VE_ASN range=274319 } on-error={}
 :do { add list=VE_ASN range=274314 } on-error={}
 :do { add list=VE_ASN range=274286 } on-error={}
 :do { add list=VE_ASN range=274280 } on-error={}
@@ -213,7 +216,6 @@
 :do { add list=VE_ASN range=26194 } on-error={}
 :do { add list=VE_ASN range=23007 } on-error={}
 :do { add list=VE_ASN range=22726 } on-error={}
-:do { add list=VE_ASN range=20312 } on-error={}
 :do { add list=VE_ASN range=19192 } on-error={}
 :do { add list=VE_ASN range=17287 } on-error={}
 :do { add list=VE_ASN range=11694 } on-error={}
@@ -222,7 +224,6 @@
 :do { add list=VE_ASN range=274886 } on-error={}
 :do { add list=VE_ASN range=274845 } on-error={}
 :do { add list=VE_ASN range=274321 } on-error={}
-:do { add list=VE_ASN range=274319 } on-error={}
 :do { add list=VE_ASN range=274232 } on-error={}
 :do { add list=VE_ASN range=274203 } on-error={}
 :do { add list=VE_ASN range=274102 } on-error={}

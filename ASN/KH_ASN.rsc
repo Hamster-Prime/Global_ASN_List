@@ -1,5 +1,5 @@
 # ASN Information in KH.
-# Last Updated: UTC 2026-12-30 04:21:58
+# Last Updated: UTC 2026-12-31 04:32:30
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading KH ASN list"
@@ -28,7 +28,6 @@
 :do { add list=KH_ASN range=7712 } on-error={}
 :do { add list=KH_ASN range=38600 } on-error={}
 :do { add list=KH_ASN range=38286 } on-error={}
-:do { add list=KH_ASN range=38209 } on-error={}
 :do { add list=KH_ASN range=154215 } on-error={}
 :do { add list=KH_ASN range=152301 } on-error={}
 :do { add list=KH_ASN range=151622 } on-error={}
@@ -38,8 +37,8 @@
 :do { add list=KH_ASN range=138340 } on-error={}
 :do { add list=KH_ASN range=137551 } on-error={}
 :do { add list=KH_ASN range=131241 } on-error={}
+:do { add list=KH_ASN range=38209 } on-error={}
 :do { add list=KH_ASN range=17981 } on-error={}
-:do { add list=KH_ASN range=147056 } on-error={}
 :do { add list=KH_ASN range=142296 } on-error={}
 :do { add list=KH_ASN range=140659 } on-error={}
 :do { add list=KH_ASN range=139588 } on-error={}
@@ -48,10 +47,8 @@
 :do { add list=KH_ASN range=137413 } on-error={}
 :do { add list=KH_ASN range=136379 } on-error={}
 :do { add list=KH_ASN range=135333 } on-error={}
-:do { add list=KH_ASN range=134478 } on-error={}
 :do { add list=KH_ASN range=133588 } on-error={}
 :do { add list=KH_ASN range=9900 } on-error={}
-:do { add list=KH_ASN range=58465 } on-error={}
 :do { add list=KH_ASN range=58424 } on-error={}
 :do { add list=KH_ASN range=55928 } on-error={}
 :do { add list=KH_ASN range=55769 } on-error={}
@@ -64,6 +61,7 @@
 :do { add list=KH_ASN range=150796 } on-error={}
 :do { add list=KH_ASN range=150295 } on-error={}
 :do { add list=KH_ASN range=149177 } on-error={}
+:do { add list=KH_ASN range=147056 } on-error={}
 :do { add list=KH_ASN range=147011 } on-error={}
 :do { add list=KH_ASN range=139285 } on-error={}
 :do { add list=KH_ASN range=139056 } on-error={}
@@ -74,12 +72,14 @@
 :do { add list=KH_ASN range=137206 } on-error={}
 :do { add list=KH_ASN range=136998 } on-error={}
 :do { add list=KH_ASN range=135380 } on-error={}
+:do { add list=KH_ASN range=134478 } on-error={}
 :do { add list=KH_ASN range=134136 } on-error={}
 :do { add list=KH_ASN range=133200 } on-error={}
 :do { add list=KH_ASN range=132730 } on-error={}
 :do { add list=KH_ASN range=132590 } on-error={}
 :do { add list=KH_ASN range=132080 } on-error={}
 :do { add list=KH_ASN range=131178 } on-error={}
+:do { add list=KH_ASN range=58465 } on-error={}
 :do { add list=KH_ASN range=45348 } on-error={}
 :do { add list=KH_ASN range=218908 } on-error={}
 :do { add list=KH_ASN range=202199 } on-error={}

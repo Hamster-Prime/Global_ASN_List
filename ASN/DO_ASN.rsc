@@ -1,5 +1,5 @@
 # ASN Information in DO.
-# Last Updated: UTC 2026-12-30 04:24:01
+# Last Updated: UTC 2026-12-31 04:35:07
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading DO ASN list"
@@ -40,7 +40,6 @@
 :do { add list=DO_ASN range=275105 } on-error={}
 :do { add list=DO_ASN range=273937 } on-error={}
 :do { add list=DO_ASN range=273861 } on-error={}
-:do { add list=DO_ASN range=273230 } on-error={}
 :do { add list=DO_ASN range=273220 } on-error={}
 :do { add list=DO_ASN range=273217 } on-error={}
 :do { add list=DO_ASN range=273162 } on-error={}
@@ -76,6 +75,7 @@
 :do { add list=DO_ASN range=273909 } on-error={}
 :do { add list=DO_ASN range=273844 } on-error={}
 :do { add list=DO_ASN range=273838 } on-error={}
+:do { add list=DO_ASN range=273230 } on-error={}
 :do { add list=DO_ASN range=273158 } on-error={}
 :do { add list=DO_ASN range=273157 } on-error={}
 :do { add list=DO_ASN range=273113 } on-error={}
@@ -112,6 +112,7 @@
 :do { add list=DO_ASN range=52471 } on-error={}
 :do { add list=DO_ASN range=46198 } on-error={}
 :do { add list=DO_ASN range=28053 } on-error={}
+:do { add list=DO_ASN range=275134 } on-error={}
 :do { add list=DO_ASN range=275131 } on-error={}
 :do { add list=DO_ASN range=275108 } on-error={}
 :do { add list=DO_ASN range=275060 } on-error={}

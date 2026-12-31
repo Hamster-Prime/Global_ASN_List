@@ -1,5 +1,5 @@
 # ASN Information in GH.
-# Last Updated: UTC 2026-12-30 04:24:13
+# Last Updated: UTC 2026-12-31 04:35:23
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading GH ASN list"
@@ -13,9 +13,9 @@
 :do { add list=GH_ASN range=37350 } on-error={}
 :do { add list=GH_ASN range=30986 } on-error={}
 :do { add list=GH_ASN range=329649 } on-error={}
+:do { add list=GH_ASN range=37012 } on-error={}
 :do { add list=GH_ASN range=328842 } on-error={}
 :do { add list=GH_ASN range=328797 } on-error={}
-:do { add list=GH_ASN range=37012 } on-error={}
 :do { add list=GH_ASN range=37087 } on-error={}
 :do { add list=GH_ASN range=37030 } on-error={}
 :do { add list=GH_ASN range=329788 } on-error={}

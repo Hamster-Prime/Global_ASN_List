@@ -1,5 +1,5 @@
 # ASN Information in PK.
-# Last Updated: UTC 2026-12-30 04:22:12
+# Last Updated: UTC 2026-12-31 04:32:48
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading PK ASN list"
@@ -32,7 +32,6 @@
 :do { add list=PK_ASN range=38710 } on-error={}
 :do { add list=PK_ASN range=150371 } on-error={}
 :do { add list=PK_ASN range=141711 } on-error={}
-:do { add list=PK_ASN range=138926 } on-error={}
 :do { add list=PK_ASN range=58895 } on-error={}
 :do { add list=PK_ASN range=55453 } on-error={}
 :do { add list=PK_ASN range=45246 } on-error={}
@@ -41,6 +40,7 @@
 :do { add list=PK_ASN range=150683 } on-error={}
 :do { add list=PK_ASN range=141023 } on-error={}
 :do { add list=PK_ASN range=139879 } on-error={}
+:do { add list=PK_ASN range=138926 } on-error={}
 :do { add list=PK_ASN range=138453 } on-error={}
 :do { add list=PK_ASN range=136525 } on-error={}
 :do { add list=PK_ASN range=135003 } on-error={}
@@ -55,11 +55,11 @@
 :do { add list=PK_ASN range=151983 } on-error={}
 :do { add list=PK_ASN range=151330 } on-error={}
 :do { add list=PK_ASN range=150671 } on-error={}
-:do { add list=PK_ASN range=142295 } on-error={}
 :do { add list=PK_ASN range=141421 } on-error={}
 :do { add list=PK_ASN range=141342 } on-error={}
 :do { add list=PK_ASN range=140499 } on-error={}
 :do { add list=PK_ASN range=138985 } on-error={}
+:do { add list=PK_ASN range=138677 } on-error={}
 :do { add list=PK_ASN range=138039 } on-error={}
 :do { add list=PK_ASN range=136184 } on-error={}
 :do { add list=PK_ASN range=134596 } on-error={}
@@ -78,6 +78,7 @@
 :do { add list=PK_ASN range=149419 } on-error={}
 :do { add list=PK_ASN range=149009 } on-error={}
 :do { add list=PK_ASN range=147302 } on-error={}
+:do { add list=PK_ASN range=142295 } on-error={}
 :do { add list=PK_ASN range=141395 } on-error={}
 :do { add list=PK_ASN range=140900 } on-error={}
 :do { add list=PK_ASN range=140594 } on-error={}
@@ -86,7 +87,6 @@
 :do { add list=PK_ASN range=139718 } on-error={}
 :do { add list=PK_ASN range=139577 } on-error={}
 :do { add list=PK_ASN range=139087 } on-error={}
-:do { add list=PK_ASN range=138677 } on-error={}
 :do { add list=PK_ASN range=137513 } on-error={}
 :do { add list=PK_ASN range=137047 } on-error={}
 :do { add list=PK_ASN range=136174 } on-error={}
@@ -120,6 +120,7 @@
 :do { add list=PK_ASN range=17911 } on-error={}
 :do { add list=PK_ASN range=17787 } on-error={}
 :do { add list=PK_ASN range=17539 } on-error={}
+:do { add list=PK_ASN range=154857 } on-error={}
 :do { add list=PK_ASN range=154755 } on-error={}
 :do { add list=PK_ASN range=154453 } on-error={}
 :do { add list=PK_ASN range=154386 } on-error={}
@@ -134,6 +135,7 @@
 :do { add list=PK_ASN range=152148 } on-error={}
 :do { add list=PK_ASN range=151646 } on-error={}
 :do { add list=PK_ASN range=151473 } on-error={}
+:do { add list=PK_ASN range=151365 } on-error={}
 :do { add list=PK_ASN range=151333 } on-error={}
 :do { add list=PK_ASN range=151048 } on-error={}
 :do { add list=PK_ASN range=150775 } on-error={}
@@ -165,7 +167,6 @@
 :do { add list=PK_ASN range=141020 } on-error={}
 :do { add list=PK_ASN range=139302 } on-error={}
 :do { add list=PK_ASN range=139292 } on-error={}
-:do { add list=PK_ASN range=138910 } on-error={}
 :do { add list=PK_ASN range=138625 } on-error={}
 :do { add list=PK_ASN range=138590 } on-error={}
 :do { add list=PK_ASN range=138444 } on-error={}
@@ -210,10 +211,10 @@
 :do { add list=PK_ASN range=37973 } on-error={}
 :do { add list=PK_ASN range=24105 } on-error={}
 :do { add list=PK_ASN range=18359 } on-error={}
+:do { add list=PK_ASN range=155221 } on-error={}
 :do { add list=PK_ASN range=154937 } on-error={}
 :do { add list=PK_ASN range=154920 } on-error={}
 :do { add list=PK_ASN range=154891 } on-error={}
-:do { add list=PK_ASN range=154857 } on-error={}
 :do { add list=PK_ASN range=154847 } on-error={}
 :do { add list=PK_ASN range=154838 } on-error={}
 :do { add list=PK_ASN range=154768 } on-error={}
@@ -247,7 +248,6 @@
 :do { add list=PK_ASN range=151844 } on-error={}
 :do { add list=PK_ASN range=151648 } on-error={}
 :do { add list=PK_ASN range=151467 } on-error={}
-:do { add list=PK_ASN range=151365 } on-error={}
 :do { add list=PK_ASN range=151189 } on-error={}
 :do { add list=PK_ASN range=151051 } on-error={}
 :do { add list=PK_ASN range=150809 } on-error={}
@@ -298,6 +298,7 @@
 :do { add list=PK_ASN range=139043 } on-error={}
 :do { add list=PK_ASN range=139024 } on-error={}
 :do { add list=PK_ASN range=138955 } on-error={}
+:do { add list=PK_ASN range=138910 } on-error={}
 :do { add list=PK_ASN range=138432 } on-error={}
 :do { add list=PK_ASN range=138426 } on-error={}
 :do { add list=PK_ASN range=138424 } on-error={}

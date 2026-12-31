@@ -1,20 +1,20 @@
 # ASN Information in LV.
-# Last Updated: UTC 2026-12-30 04:22:56
+# Last Updated: UTC 2026-12-31 04:33:46
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LV ASN list"
 /routing filter num-list
 :do { add list=LV_ASN range=12578 } on-error={}
 :do { add list=LV_ASN range=12993 } on-error={}
-:do { add list=LV_ASN range=58061 } on-error={}
 :do { add list=LV_ASN range=31059 } on-error={}
+:do { add list=LV_ASN range=58061 } on-error={}
 :do { add list=LV_ASN range=42532 } on-error={}
 :do { add list=LV_ASN range=214507 } on-error={}
 :do { add list=LV_ASN range=212911 } on-error={}
 :do { add list=LV_ASN range=209018 } on-error={}
 :do { add list=LV_ASN range=2588 } on-error={}
-:do { add list=LV_ASN range=8194 } on-error={}
 :do { add list=LV_ASN range=24589 } on-error={}
+:do { add list=LV_ASN range=8194 } on-error={}
 :do { add list=LV_ASN range=199103 } on-error={}
 :do { add list=LV_ASN range=5518 } on-error={}
 :do { add list=LV_ASN range=5538 } on-error={}
@@ -79,6 +79,7 @@
 :do { add list=LV_ASN range=50893 } on-error={}
 :do { add list=LV_ASN range=49549 } on-error={}
 :do { add list=LV_ASN range=47371 } on-error={}
+:do { add list=LV_ASN range=43123 } on-error={}
 :do { add list=LV_ASN range=43104 } on-error={}
 :do { add list=LV_ASN range=41679 } on-error={}
 :do { add list=LV_ASN range=41424 } on-error={}
@@ -162,7 +163,6 @@
 :do { add list=LV_ASN range=43615 } on-error={}
 :do { add list=LV_ASN range=43188 } on-error={}
 :do { add list=LV_ASN range=43162 } on-error={}
-:do { add list=LV_ASN range=43123 } on-error={}
 :do { add list=LV_ASN range=42936 } on-error={}
 :do { add list=LV_ASN range=42663 } on-error={}
 :do { add list=LV_ASN range=41376 } on-error={}
@@ -198,6 +198,7 @@
 :do { add list=LV_ASN range=218085 } on-error={}
 :do { add list=LV_ASN range=218080 } on-error={}
 :do { add list=LV_ASN range=218026 } on-error={}
+:do { add list=LV_ASN range=217923 } on-error={}
 :do { add list=LV_ASN range=216464 } on-error={}
 :do { add list=LV_ASN range=215702 } on-error={}
 :do { add list=LV_ASN range=215329 } on-error={}

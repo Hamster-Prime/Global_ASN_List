@@ -1,5 +1,5 @@
 # ASN Information in IS.
-# Last Updated: UTC 2026-12-30 04:22:35
+# Last Updated: UTC 2026-12-31 04:33:19
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading IS ASN list"
@@ -37,6 +37,7 @@
 :do { add list=IS_ASN range=39532 } on-error={}
 :do { add list=IS_ASN range=31441 } on-error={}
 :do { add list=IS_ASN range=219430 } on-error={}
+:do { add list=IS_ASN range=217692 } on-error={}
 :do { add list=IS_ASN range=215823 } on-error={}
 :do { add list=IS_ASN range=214144 } on-error={}
 :do { add list=IS_ASN range=212926 } on-error={}

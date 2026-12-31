@@ -1,5 +1,5 @@
 # ASN Information in SA.
-# Last Updated: UTC 2026-12-30 04:23:02
+# Last Updated: UTC 2026-12-31 04:33:54
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SA ASN list"
@@ -37,7 +37,6 @@
 :do { add list=SA_ASN range=201771 } on-error={}
 :do { add list=SA_ASN range=57968 } on-error={}
 :do { add list=SA_ASN range=50517 } on-error={}
-:do { add list=SA_ASN range=49474 } on-error={}
 :do { add list=SA_ASN range=48937 } on-error={}
 :do { add list=SA_ASN range=48932 } on-error={}
 :do { add list=SA_ASN range=43987 } on-error={}
@@ -54,7 +53,6 @@
 :do { add list=SA_ASN range=204011 } on-error={}
 :do { add list=SA_ASN range=203268 } on-error={}
 :do { add list=SA_ASN range=200025 } on-error={}
-:do { add list=SA_ASN range=198406 } on-error={}
 :do { add list=SA_ASN range=62415 } on-error={}
 :do { add list=SA_ASN range=61073 } on-error={}
 :do { add list=SA_ASN range=60055 } on-error={}
@@ -66,6 +64,7 @@
 :do { add list=SA_ASN range=56714 } on-error={}
 :do { add list=SA_ASN range=51975 } on-error={}
 :do { add list=SA_ASN range=49610 } on-error={}
+:do { add list=SA_ASN range=49474 } on-error={}
 :do { add list=SA_ASN range=48840 } on-error={}
 :do { add list=SA_ASN range=47907 } on-error={}
 :do { add list=SA_ASN range=44577 } on-error={}
@@ -97,6 +96,7 @@
 :do { add list=SA_ASN range=202982 } on-error={}
 :do { add list=SA_ASN range=201484 } on-error={}
 :do { add list=SA_ASN range=200852 } on-error={}
+:do { add list=SA_ASN range=198406 } on-error={}
 :do { add list=SA_ASN range=197994 } on-error={}
 :do { add list=SA_ASN range=197858 } on-error={}
 :do { add list=SA_ASN range=12529 } on-error={}

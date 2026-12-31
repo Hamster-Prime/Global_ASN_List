@@ -1,17 +1,17 @@
 # ASN Information in CZ.
-# Last Updated: UTC 2026-12-30 04:22:38
+# Last Updated: UTC 2026-12-31 04:33:22
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CZ ASN list"
 /routing filter num-list
 :do { add list=CZ_ASN range=29208 } on-error={}
 :do { add list=CZ_ASN range=214757 } on-error={}
-:do { add list=CZ_ASN range=25192 } on-error={}
 :do { add list=CZ_ASN range=29504 } on-error={}
+:do { add list=CZ_ASN range=25192 } on-error={}
 :do { add list=CZ_ASN range=28725 } on-error={}
 :do { add list=CZ_ASN range=47232 } on-error={}
-:do { add list=CZ_ASN range=2852 } on-error={}
 :do { add list=CZ_ASN range=49121 } on-error={}
+:do { add list=CZ_ASN range=2852 } on-error={}
 :do { add list=CZ_ASN range=6881 } on-error={}
 :do { add list=CZ_ASN range=63113 } on-error={}
 :do { add list=CZ_ASN range=43037 } on-error={}
@@ -145,8 +145,8 @@
 :do { add list=CZ_ASN range=197013 } on-error={}
 :do { add list=CZ_ASN range=52092 } on-error={}
 :do { add list=CZ_ASN range=44712 } on-error={}
-:do { add list=CZ_ASN range=204772 } on-error={}
 :do { add list=CZ_ASN range=210915 } on-error={}
+:do { add list=CZ_ASN range=204772 } on-error={}
 :do { add list=CZ_ASN range=196843 } on-error={}
 :do { add list=CZ_ASN range=20723 } on-error={}
 :do { add list=CZ_ASN range=50398 } on-error={}
@@ -242,6 +242,7 @@
 :do { add list=CZ_ASN range=49142 } on-error={}
 :do { add list=CZ_ASN range=49095 } on-error={}
 :do { add list=CZ_ASN range=48661 } on-error={}
+:do { add list=CZ_ASN range=48405 } on-error={}
 :do { add list=CZ_ASN range=48091 } on-error={}
 :do { add list=CZ_ASN range=47767 } on-error={}
 :do { add list=CZ_ASN range=47749 } on-error={}
@@ -262,7 +263,6 @@
 :do { add list=CZ_ASN range=216450 } on-error={}
 :do { add list=CZ_ASN range=215602 } on-error={}
 :do { add list=CZ_ASN range=215588 } on-error={}
-:do { add list=CZ_ASN range=215353 } on-error={}
 :do { add list=CZ_ASN range=215308 } on-error={}
 :do { add list=CZ_ASN range=214703 } on-error={}
 :do { add list=CZ_ASN range=213558 } on-error={}
@@ -382,7 +382,6 @@
 :do { add list=CZ_ASN range=48926 } on-error={}
 :do { add list=CZ_ASN range=48889 } on-error={}
 :do { add list=CZ_ASN range=48574 } on-error={}
-:do { add list=CZ_ASN range=48405 } on-error={}
 :do { add list=CZ_ASN range=48364 } on-error={}
 :do { add list=CZ_ASN range=48131 } on-error={}
 :do { add list=CZ_ASN range=47681 } on-error={}
@@ -426,6 +425,7 @@
 :do { add list=CZ_ASN range=215711 } on-error={}
 :do { add list=CZ_ASN range=215676 } on-error={}
 :do { add list=CZ_ASN range=215354 } on-error={}
+:do { add list=CZ_ASN range=215353 } on-error={}
 :do { add list=CZ_ASN range=215260 } on-error={}
 :do { add list=CZ_ASN range=214945 } on-error={}
 :do { add list=CZ_ASN range=214886 } on-error={}

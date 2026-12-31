@@ -1,5 +1,5 @@
 # ASN Information in GR.
-# Last Updated: UTC 2026-12-30 04:22:40
+# Last Updated: UTC 2026-12-31 04:33:25
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading GR ASN list"
@@ -14,8 +14,8 @@
 :do { add list=GR_ASN range=51505 } on-error={}
 :do { add list=GR_ASN range=203101 } on-error={}
 :do { add list=GR_ASN range=8280 } on-error={}
-:do { add list=GR_ASN range=209162 } on-error={}
 :do { add list=GR_ASN range=212699 } on-error={}
+:do { add list=GR_ASN range=209162 } on-error={}
 :do { add list=GR_ASN range=197899 } on-error={}
 :do { add list=GR_ASN range=56457 } on-error={}
 :do { add list=GR_ASN range=201494 } on-error={}
@@ -37,8 +37,8 @@
 :do { add list=GR_ASN range=15544 } on-error={}
 :do { add list=GR_ASN range=206652 } on-error={}
 :do { add list=GR_ASN range=199399 } on-error={}
-:do { add list=GR_ASN range=56910 } on-error={}
 :do { add list=GR_ASN range=211065 } on-error={}
+:do { add list=GR_ASN range=56910 } on-error={}
 :do { add list=GR_ASN range=203348 } on-error={}
 :do { add list=GR_ASN range=48053 } on-error={}
 :do { add list=GR_ASN range=202112 } on-error={}
@@ -51,11 +51,11 @@
 :do { add list=GR_ASN range=211186 } on-error={}
 :do { add list=GR_ASN range=212433 } on-error={}
 :do { add list=GR_ASN range=214618 } on-error={}
-:do { add list=GR_ASN range=8522 } on-error={}
 :do { add list=GR_ASN range=214914 } on-error={}
 :do { add list=GR_ASN range=209872 } on-error={}
 :do { add list=GR_ASN range=207767 } on-error={}
 :do { add list=GR_ASN range=212337 } on-error={}
+:do { add list=GR_ASN range=8522 } on-error={}
 :do { add list=GR_ASN range=50311 } on-error={}
 :do { add list=GR_ASN range=48172 } on-error={}
 :do { add list=GR_ASN range=213835 } on-error={}
@@ -78,7 +78,6 @@
 :do { add list=GR_ASN range=41579 } on-error={}
 :do { add list=GR_ASN range=217936 } on-error={}
 :do { add list=GR_ASN range=215804 } on-error={}
-:do { add list=GR_ASN range=212984 } on-error={}
 :do { add list=GR_ASN range=206697 } on-error={}
 :do { add list=GR_ASN range=200314 } on-error={}
 :do { add list=GR_ASN range=199375 } on-error={}
@@ -97,6 +96,7 @@
 :do { add list=GR_ASN range=42680 } on-error={}
 :do { add list=GR_ASN range=42070 } on-error={}
 :do { add list=GR_ASN range=39867 } on-error={}
+:do { add list=GR_ASN range=35499 } on-error={}
 :do { add list=GR_ASN range=35472 } on-error={}
 :do { add list=GR_ASN range=35459 } on-error={}
 :do { add list=GR_ASN range=34780 } on-error={}
@@ -109,13 +109,13 @@
 :do { add list=GR_ASN range=28969 } on-error={}
 :do { add list=GR_ASN range=24849 } on-error={}
 :do { add list=GR_ASN range=218429 } on-error={}
-:do { add list=GR_ASN range=215734 } on-error={}
 :do { add list=GR_ASN range=215036 } on-error={}
 :do { add list=GR_ASN range=214948 } on-error={}
 :do { add list=GR_ASN range=214791 } on-error={}
 :do { add list=GR_ASN range=214452 } on-error={}
 :do { add list=GR_ASN range=214261 } on-error={}
 :do { add list=GR_ASN range=213218 } on-error={}
+:do { add list=GR_ASN range=212984 } on-error={}
 :do { add list=GR_ASN range=212326 } on-error={}
 :do { add list=GR_ASN range=211677 } on-error={}
 :do { add list=GR_ASN range=211064 } on-error={}
@@ -162,7 +162,6 @@
 :do { add list=GR_ASN range=41125 } on-error={}
 :do { add list=GR_ASN range=40990 } on-error={}
 :do { add list=GR_ASN range=39481 } on-error={}
-:do { add list=GR_ASN range=35499 } on-error={}
 :do { add list=GR_ASN range=3323 } on-error={}
 :do { add list=GR_ASN range=3260 } on-error={}
 :do { add list=GR_ASN range=29353 } on-error={}
@@ -176,6 +175,7 @@
 :do { add list=GR_ASN range=218454 } on-error={}
 :do { add list=GR_ASN range=216028 } on-error={}
 :do { add list=GR_ASN range=215980 } on-error={}
+:do { add list=GR_ASN range=215734 } on-error={}
 :do { add list=GR_ASN range=215684 } on-error={}
 :do { add list=GR_ASN range=215161 } on-error={}
 :do { add list=GR_ASN range=214298 } on-error={}

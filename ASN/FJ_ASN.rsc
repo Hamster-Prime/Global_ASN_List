@@ -1,5 +1,5 @@
 # ASN Information in FJ.
-# Last Updated: UTC 2026-12-30 04:23:29
+# Last Updated: UTC 2026-12-31 04:34:28
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading FJ ASN list"
