@@ -1,5 +1,5 @@
 # ASN Information in LY.
-# Last Updated: UTC 2026-12-31 04:35:10
+# Last Updated: UTC 2027-01-01 04:50:44
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LY ASN list"

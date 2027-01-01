@@ -1,5 +1,5 @@
 # ASN Information in EC.
-# Last Updated: UTC 2026-12-31 04:34:48
+# Last Updated: UTC 2027-01-01 04:50:26
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading EC ASN list"
@@ -59,7 +59,6 @@
 :do { add list=EC_ASN range=273127 } on-error={}
 :do { add list=EC_ASN range=273035 } on-error={}
 :do { add list=EC_ASN range=272998 } on-error={}
-:do { add list=EC_ASN range=272147 } on-error={}
 :do { add list=EC_ASN range=272097 } on-error={}
 :do { add list=EC_ASN range=272075 } on-error={}
 :do { add list=EC_ASN range=272032 } on-error={}
@@ -102,11 +101,12 @@
 :do { add list=EC_ASN range=27919 } on-error={}
 :do { add list=EC_ASN range=27820 } on-error={}
 :do { add list=EC_ASN range=27784 } on-error={}
-:do { add list=EC_ASN range=27738 } on-error={}
 :do { add list=EC_ASN range=27668 } on-error={}
 :do { add list=EC_ASN range=275085 } on-error={}
 :do { add list=EC_ASN range=275039 } on-error={}
+:do { add list=EC_ASN range=275034 } on-error={}
 :do { add list=EC_ASN range=274981 } on-error={}
+:do { add list=EC_ASN range=274968 } on-error={}
 :do { add list=EC_ASN range=274932 } on-error={}
 :do { add list=EC_ASN range=274897 } on-error={}
 :do { add list=EC_ASN range=274890 } on-error={}
@@ -133,6 +133,7 @@
 :do { add list=EC_ASN range=272939 } on-error={}
 :do { add list=EC_ASN range=272914 } on-error={}
 :do { add list=EC_ASN range=272819 } on-error={}
+:do { add list=EC_ASN range=272147 } on-error={}
 :do { add list=EC_ASN range=272080 } on-error={}
 :do { add list=EC_ASN range=272034 } on-error={}
 :do { add list=EC_ASN range=271941 } on-error={}
@@ -176,9 +177,8 @@
 :do { add list=EC_ASN range=27844 } on-error={}
 :do { add list=EC_ASN range=27757 } on-error={}
 :do { add list=EC_ASN range=27740 } on-error={}
+:do { add list=EC_ASN range=27738 } on-error={}
 :do { add list=EC_ASN range=275080 } on-error={}
-:do { add list=EC_ASN range=275034 } on-error={}
-:do { add list=EC_ASN range=274968 } on-error={}
 :do { add list=EC_ASN range=274252 } on-error={}
 :do { add list=EC_ASN range=274188 } on-error={}
 :do { add list=EC_ASN range=274169 } on-error={}

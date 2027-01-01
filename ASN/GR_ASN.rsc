@@ -1,5 +1,5 @@
 # ASN Information in GR.
-# Last Updated: UTC 2026-12-31 04:33:25
+# Last Updated: UTC 2027-01-01 04:49:13
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading GR ASN list"
@@ -33,8 +33,8 @@
 :do { add list=GR_ASN range=196945 } on-error={}
 :do { add list=GR_ASN range=50520 } on-error={}
 :do { add list=GR_ASN range=35506 } on-error={}
-:do { add list=GR_ASN range=209608 } on-error={}
 :do { add list=GR_ASN range=15544 } on-error={}
+:do { add list=GR_ASN range=209608 } on-error={}
 :do { add list=GR_ASN range=206652 } on-error={}
 :do { add list=GR_ASN range=199399 } on-error={}
 :do { add list=GR_ASN range=211065 } on-error={}
@@ -54,19 +54,18 @@
 :do { add list=GR_ASN range=214914 } on-error={}
 :do { add list=GR_ASN range=209872 } on-error={}
 :do { add list=GR_ASN range=207767 } on-error={}
-:do { add list=GR_ASN range=212337 } on-error={}
+:do { add list=GR_ASN range=48172 } on-error={}
 :do { add list=GR_ASN range=8522 } on-error={}
 :do { add list=GR_ASN range=50311 } on-error={}
-:do { add list=GR_ASN range=48172 } on-error={}
 :do { add list=GR_ASN range=213835 } on-error={}
 :do { add list=GR_ASN range=212485 } on-error={}
+:do { add list=GR_ASN range=212337 } on-error={}
 :do { add list=GR_ASN range=50919 } on-error={}
 :do { add list=GR_ASN range=210477 } on-error={}
 :do { add list=GR_ASN range=207540 } on-error={}
 :do { add list=GR_ASN range=48449 } on-error={}
 :do { add list=GR_ASN range=57794 } on-error={}
 :do { add list=GR_ASN range=51574 } on-error={}
-:do { add list=GR_ASN range=35372 } on-error={}
 :do { add list=GR_ASN range=208785 } on-error={}
 :do { add list=GR_ASN range=8499 } on-error={}
 :do { add list=GR_ASN range=206529 } on-error={}
@@ -76,6 +75,7 @@
 :do { add list=GR_ASN range=56815 } on-error={}
 :do { add list=GR_ASN range=50148 } on-error={}
 :do { add list=GR_ASN range=41579 } on-error={}
+:do { add list=GR_ASN range=35372 } on-error={}
 :do { add list=GR_ASN range=217936 } on-error={}
 :do { add list=GR_ASN range=215804 } on-error={}
 :do { add list=GR_ASN range=206697 } on-error={}

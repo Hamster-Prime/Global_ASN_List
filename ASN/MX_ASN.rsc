@@ -1,5 +1,5 @@
 # ASN Information in MX.
-# Last Updated: UTC 2026-12-31 04:34:38
+# Last Updated: UTC 2027-01-01 04:50:15
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading MX ASN list"
@@ -531,6 +531,7 @@
 :do { add list=MX_ASN range=28455 } on-error={}
 :do { add list=MX_ASN range=28443 } on-error={}
 :do { add list=MX_ASN range=28400 } on-error={}
+:do { add list=MX_ASN range=275555 } on-error={}
 :do { add list=MX_ASN range=275550 } on-error={}
 :do { add list=MX_ASN range=274458 } on-error={}
 :do { add list=MX_ASN range=274446 } on-error={}

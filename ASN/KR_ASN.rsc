@@ -1,5 +1,5 @@
 # ASN Information in KR.
-# Last Updated: UTC 2026-12-31 04:32:35
+# Last Updated: UTC 2027-01-01 04:48:33
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading KR ASN list"
@@ -14,8 +14,8 @@
 :do { add list=KR_ASN range=9848 } on-error={}
 :do { add list=KR_ASN range=149522 } on-error={}
 :do { add list=KR_ASN range=9457 } on-error={}
-:do { add list=KR_ASN range=38090 } on-error={}
 :do { add list=KR_ASN range=9286 } on-error={}
+:do { add list=KR_ASN range=38090 } on-error={}
 :do { add list=KR_ASN range=138195 } on-error={}
 :do { add list=KR_ASN range=1237 } on-error={}
 :do { add list=KR_ASN range=38091 } on-error={}
@@ -61,9 +61,9 @@
 :do { add list=KR_ASN range=38676 } on-error={}
 :do { add list=KR_ASN range=38667 } on-error={}
 :do { add list=KR_ASN range=23908 } on-error={}
-:do { add list=KR_ASN range=23596 } on-error={}
 :do { add list=KR_ASN range=23575 } on-error={}
 :do { add list=KR_ASN range=18298 } on-error={}
+:do { add list=KR_ASN range=18026 } on-error={}
 :do { add list=KR_ASN range=17862 } on-error={}
 :do { add list=KR_ASN range=1781 } on-error={}
 :do { add list=KR_ASN range=17592 } on-error={}
@@ -104,7 +104,6 @@
 :do { add list=KR_ASN range=7560 } on-error={}
 :do { add list=KR_ASN range=7558 } on-error={}
 :do { add list=KR_ASN range=7557 } on-error={}
-:do { add list=KR_ASN range=55616 } on-error={}
 :do { add list=KR_ASN range=55609 } on-error={}
 :do { add list=KR_ASN range=4669 } on-error={}
 :do { add list=KR_ASN range=4665 } on-error={}
@@ -114,7 +113,6 @@
 :do { add list=KR_ASN range=45401 } on-error={}
 :do { add list=KR_ASN range=45399 } on-error={}
 :do { add list=KR_ASN range=45382 } on-error={}
-:do { add list=KR_ASN range=38701 } on-error={}
 :do { add list=KR_ASN range=38688 } on-error={}
 :do { add list=KR_ASN range=38686 } on-error={}
 :do { add list=KR_ASN range=38680 } on-error={}
@@ -126,8 +124,10 @@
 :do { add list=KR_ASN range=38098 } on-error={}
 :do { add list=KR_ASN range=38089 } on-error={}
 :do { add list=KR_ASN range=3784 } on-error={}
+:do { add list=KR_ASN range=23596 } on-error={}
 :do { add list=KR_ASN range=23554 } on-error={}
 :do { add list=KR_ASN range=215343 } on-error={}
+:do { add list=KR_ASN range=198840 } on-error={}
 :do { add list=KR_ASN range=18373 } on-error={}
 :do { add list=KR_ASN range=18326 } on-error={}
 :do { add list=KR_ASN range=18317 } on-error={}
@@ -136,7 +136,6 @@
 :do { add list=KR_ASN range=18164 } on-error={}
 :do { add list=KR_ASN range=18158 } on-error={}
 :do { add list=KR_ASN range=18034 } on-error={}
-:do { add list=KR_ASN range=18026 } on-error={}
 :do { add list=KR_ASN range=17837 } on-error={}
 :do { add list=KR_ASN range=17834 } on-error={}
 :do { add list=KR_ASN range=17612 } on-error={}
@@ -208,6 +207,7 @@
 :do { add list=KR_ASN range=9696 } on-error={}
 :do { add list=KR_ASN range=9693 } on-error={}
 :do { add list=KR_ASN range=9692 } on-error={}
+:do { add list=KR_ASN range=9691 } on-error={}
 :do { add list=KR_ASN range=9690 } on-error={}
 :do { add list=KR_ASN range=9689 } on-error={}
 :do { add list=KR_ASN range=9684 } on-error={}
@@ -252,7 +252,9 @@
 :do { add list=KR_ASN range=55622 } on-error={}
 :do { add list=KR_ASN range=55621 } on-error={}
 :do { add list=KR_ASN range=55620 } on-error={}
+:do { add list=KR_ASN range=55618 } on-error={}
 :do { add list=KR_ASN range=55617 } on-error={}
+:do { add list=KR_ASN range=55616 } on-error={}
 :do { add list=KR_ASN range=55615 } on-error={}
 :do { add list=KR_ASN range=55613 } on-error={}
 :do { add list=KR_ASN range=55611 } on-error={}
@@ -312,6 +314,7 @@
 :do { add list=KR_ASN range=3976 } on-error={}
 :do { add list=KR_ASN range=38708 } on-error={}
 :do { add list=KR_ASN range=38702 } on-error={}
+:do { add list=KR_ASN range=38701 } on-error={}
 :do { add list=KR_ASN range=38698 } on-error={}
 :do { add list=KR_ASN range=38697 } on-error={}
 :do { add list=KR_ASN range=38696 } on-error={}
@@ -397,7 +400,6 @@
 :do { add list=KR_ASN range=202348 } on-error={}
 :do { add list=KR_ASN range=202002 } on-error={}
 :do { add list=KR_ASN range=200140 } on-error={}
-:do { add list=KR_ASN range=198840 } on-error={}
 :do { add list=KR_ASN range=18401 } on-error={}
 :do { add list=KR_ASN range=18341 } on-error={}
 :do { add list=KR_ASN range=18340 } on-error={}
@@ -612,7 +614,6 @@
 :do { add list=KR_ASN range=9698 } on-error={}
 :do { add list=KR_ASN range=9697 } on-error={}
 :do { add list=KR_ASN range=9695 } on-error={}
-:do { add list=KR_ASN range=9691 } on-error={}
 :do { add list=KR_ASN range=9688 } on-error={}
 :do { add list=KR_ASN range=9687 } on-error={}
 :do { add list=KR_ASN range=9685 } on-error={}
@@ -648,7 +649,6 @@
 :do { add list=KR_ASN range=55627 } on-error={}
 :do { add list=KR_ASN range=55626 } on-error={}
 :do { add list=KR_ASN range=55623 } on-error={}
-:do { add list=KR_ASN range=55618 } on-error={}
 :do { add list=KR_ASN range=55614 } on-error={}
 :do { add list=KR_ASN range=55601 } on-error={}
 :do { add list=KR_ASN range=55597 } on-error={}

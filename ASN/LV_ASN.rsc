@@ -1,5 +1,5 @@
 # ASN Information in LV.
-# Last Updated: UTC 2026-12-31 04:33:46
+# Last Updated: UTC 2027-01-01 04:49:30
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LV ASN list"
@@ -27,13 +27,12 @@
 :do { add list=LV_ASN range=34073 } on-error={}
 :do { add list=LV_ASN range=211381 } on-error={}
 :do { add list=LV_ASN range=29600 } on-error={}
-:do { add list=LV_ASN range=215373 } on-error={}
 :do { add list=LV_ASN range=52173 } on-error={}
 :do { add list=LV_ASN range=51955 } on-error={}
 :do { add list=LV_ASN range=219443 } on-error={}
+:do { add list=LV_ASN range=215373 } on-error={}
 :do { add list=LV_ASN range=20910 } on-error={}
 :do { add list=LV_ASN range=47485 } on-error={}
-:do { add list=LV_ASN range=43317 } on-error={}
 :do { add list=LV_ASN range=39900 } on-error={}
 :do { add list=LV_ASN range=218731 } on-error={}
 :do { add list=LV_ASN range=218148 } on-error={}
@@ -54,6 +53,7 @@
 :do { add list=LV_ASN range=52048 } on-error={}
 :do { add list=LV_ASN range=51548 } on-error={}
 :do { add list=LV_ASN range=51338 } on-error={}
+:do { add list=LV_ASN range=43317 } on-error={}
 :do { add list=LV_ASN range=43028 } on-error={}
 :do { add list=LV_ASN range=42078 } on-error={}
 :do { add list=LV_ASN range=41726 } on-error={}
@@ -121,7 +121,6 @@
 :do { add list=LV_ASN range=15483 } on-error={}
 :do { add list=LV_ASN range=15392 } on-error={}
 :do { add list=LV_ASN range=13244 } on-error={}
-:do { add list=LV_ASN range=12443 } on-error={}
 :do { add list=LV_ASN range=9091 } on-error={}
 :do { add list=LV_ASN range=8538 } on-error={}
 :do { add list=LV_ASN range=6851 } on-error={}
@@ -273,6 +272,7 @@
 :do { add list=LV_ASN range=13070 } on-error={}
 :do { add list=LV_ASN range=12965 } on-error={}
 :do { add list=LV_ASN range=12525 } on-error={}
+:do { add list=LV_ASN range=12443 } on-error={}
 :do { add list=LV_ASN range=56925 } on-error={}
 :do { add list=LV_ASN range=50755 } on-error={}
 :do { add list=LV_ASN range=211008 } on-error={}

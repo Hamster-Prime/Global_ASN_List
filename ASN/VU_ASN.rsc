@@ -1,5 +1,5 @@
 # ASN Information in VU.
-# Last Updated: UTC 2026-12-31 04:34:30
+# Last Updated: UTC 2027-01-01 04:50:08
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading VU ASN list"

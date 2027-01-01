@@ -1,5 +1,5 @@
 # ASN Information in AE.
-# Last Updated: UTC 2026-12-31 04:33:55
+# Last Updated: UTC 2027-01-01 04:49:38
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading AE ASN list"
@@ -13,8 +13,8 @@
 :do { add list=AE_ASN range=36231 } on-error={}
 :do { add list=AE_ASN range=49813 } on-error={}
 :do { add list=AE_ASN range=57187 } on-error={}
-:do { add list=AE_ASN range=215730 } on-error={}
 :do { add list=AE_ASN range=51247 } on-error={}
+:do { add list=AE_ASN range=215730 } on-error={}
 :do { add list=AE_ASN range=200851 } on-error={}
 :do { add list=AE_ASN range=216071 } on-error={}
 :do { add list=AE_ASN range=218764 } on-error={}
@@ -24,13 +24,13 @@
 :do { add list=AE_ASN range=41268 } on-error={}
 :do { add list=AE_ASN range=208800 } on-error={}
 :do { add list=AE_ASN range=200315 } on-error={}
-:do { add list=AE_ASN range=212809 } on-error={}
 :do { add list=AE_ASN range=211273 } on-error={}
 :do { add list=AE_ASN range=216382 } on-error={}
 :do { add list=AE_ASN range=204523 } on-error={}
 :do { add list=AE_ASN range=35086 } on-error={}
 :do { add list=AE_ASN range=216154 } on-error={}
 :do { add list=AE_ASN range=208006 } on-error={}
+:do { add list=AE_ASN range=207957 } on-error={}
 :do { add list=AE_ASN range=203656 } on-error={}
 :do { add list=AE_ASN range=198566 } on-error={}
 :do { add list=AE_ASN range=59605 } on-error={}
@@ -51,6 +51,7 @@
 :do { add list=AE_ASN range=198077 } on-error={}
 :do { add list=AE_ASN range=57511 } on-error={}
 :do { add list=AE_ASN range=50710 } on-error={}
+:do { add list=AE_ASN range=219258 } on-error={}
 :do { add list=AE_ASN range=219017 } on-error={}
 :do { add list=AE_ASN range=218669 } on-error={}
 :do { add list=AE_ASN range=218496 } on-error={}
@@ -74,7 +75,6 @@
 :do { add list=AE_ASN range=49832 } on-error={}
 :do { add list=AE_ASN range=25465 } on-error={}
 :do { add list=AE_ASN range=219329 } on-error={}
-:do { add list=AE_ASN range=219258 } on-error={}
 :do { add list=AE_ASN range=219177 } on-error={}
 :do { add list=AE_ASN range=218334 } on-error={}
 :do { add list=AE_ASN range=215078 } on-error={}
@@ -140,7 +140,9 @@
 :do { add list=AE_ASN range=214798 } on-error={}
 :do { add list=AE_ASN range=213811 } on-error={}
 :do { add list=AE_ASN range=213456 } on-error={}
+:do { add list=AE_ASN range=212872 } on-error={}
 :do { add list=AE_ASN range=212827 } on-error={}
+:do { add list=AE_ASN range=212809 } on-error={}
 :do { add list=AE_ASN range=212741 } on-error={}
 :do { add list=AE_ASN range=212468 } on-error={}
 :do { add list=AE_ASN range=212020 } on-error={}

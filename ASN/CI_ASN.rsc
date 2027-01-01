@@ -1,5 +1,5 @@
 # ASN Information in CI.
-# Last Updated: UTC 2026-12-31 04:35:24
+# Last Updated: UTC 2027-01-01 04:50:56
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CI ASN list"
@@ -8,12 +8,12 @@
 :do { add list=CI_ASN range=36924 } on-error={}
 :do { add list=CI_ASN range=37381 } on-error={}
 :do { add list=CI_ASN range=36974 } on-error={}
-:do { add list=CI_ASN range=327746 } on-error={}
 :do { add list=CI_ASN range=37190 } on-error={}
 :do { add list=CI_ASN range=329784 } on-error={}
 :do { add list=CI_ASN range=328729 } on-error={}
 :do { add list=CI_ASN range=328290 } on-error={}
 :do { add list=CI_ASN range=327773 } on-error={}
+:do { add list=CI_ASN range=327746 } on-error={}
 :do { add list=CI_ASN range=329779 } on-error={}
 :do { add list=CI_ASN range=329666 } on-error={}
 :do { add list=CI_ASN range=329602 } on-error={}

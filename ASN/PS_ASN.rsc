@@ -1,25 +1,23 @@
 # ASN Information in PS.
-# Last Updated: UTC 2026-12-31 04:34:05
+# Last Updated: UTC 2027-01-01 04:49:47
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading PS ASN list"
 /routing filter num-list
 :do { add list=PS_ASN range=12975 } on-error={}
 :do { add list=PS_ASN range=51407 } on-error={}
-:do { add list=PS_ASN range=42013 } on-error={}
-:do { add list=PS_ASN range=12754 } on-error={}
 :do { add list=PS_ASN range=211057 } on-error={}
+:do { add list=PS_ASN range=12754 } on-error={}
 :do { add list=PS_ASN range=48966 } on-error={}
-:do { add list=PS_ASN range=51336 } on-error={}
 :do { add list=PS_ASN range=47253 } on-error={}
+:do { add list=PS_ASN range=51336 } on-error={}
+:do { add list=PS_ASN range=42013 } on-error={}
 :do { add list=PS_ASN range=215886 } on-error={}
 :do { add list=PS_ASN range=20719 } on-error={}
 :do { add list=PS_ASN range=52145 } on-error={}
 :do { add list=PS_ASN range=48270 } on-error={}
 :do { add list=PS_ASN range=47546 } on-error={}
-:do { add list=PS_ASN range=44213 } on-error={}
 :do { add list=PS_ASN range=35385 } on-error={}
-:do { add list=PS_ASN range=219439 } on-error={}
 :do { add list=PS_ASN range=214920 } on-error={}
 :do { add list=PS_ASN range=210974 } on-error={}
 :do { add list=PS_ASN range=210476 } on-error={}
@@ -37,9 +35,11 @@
 :do { add list=PS_ASN range=51440 } on-error={}
 :do { add list=PS_ASN range=50330 } on-error={}
 :do { add list=PS_ASN range=47154 } on-error={}
+:do { add list=PS_ASN range=44213 } on-error={}
 :do { add list=PS_ASN range=42506 } on-error={}
 :do { add list=PS_ASN range=42314 } on-error={}
 :do { add list=PS_ASN range=29310 } on-error={}
+:do { add list=PS_ASN range=219439 } on-error={}
 :do { add list=PS_ASN range=219191 } on-error={}
 :do { add list=PS_ASN range=218959 } on-error={}
 :do { add list=PS_ASN range=218920 } on-error={}

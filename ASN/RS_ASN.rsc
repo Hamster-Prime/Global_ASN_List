@@ -1,5 +1,5 @@
 # ASN Information in RS.
-# Last Updated: UTC 2026-12-31 04:33:34
+# Last Updated: UTC 2027-01-01 04:49:20
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading RS ASN list"
@@ -14,8 +14,8 @@
 :do { add list=RS_ASN range=41897 } on-error={}
 :do { add list=RS_ASN range=205620 } on-error={}
 :do { add list=RS_ASN range=39311 } on-error={}
-:do { add list=RS_ASN range=35779 } on-error={}
 :do { add list=RS_ASN range=47479 } on-error={}
+:do { add list=RS_ASN range=35779 } on-error={}
 :do { add list=RS_ASN range=13303 } on-error={}
 :do { add list=RS_ASN range=60733 } on-error={}
 :do { add list=RS_ASN range=213306 } on-error={}
@@ -66,7 +66,6 @@
 :do { add list=RS_ASN range=50653 } on-error={}
 :do { add list=RS_ASN range=49714 } on-error={}
 :do { add list=RS_ASN range=49486 } on-error={}
-:do { add list=RS_ASN range=49198 } on-error={}
 :do { add list=RS_ASN range=48015 } on-error={}
 :do { add list=RS_ASN range=47666 } on-error={}
 :do { add list=RS_ASN range=47663 } on-error={}
@@ -121,6 +120,7 @@
 :do { add list=RS_ASN range=51908 } on-error={}
 :do { add list=RS_ASN range=51602 } on-error={}
 :do { add list=RS_ASN range=51002 } on-error={}
+:do { add list=RS_ASN range=49198 } on-error={}
 :do { add list=RS_ASN range=49167 } on-error={}
 :do { add list=RS_ASN range=49122 } on-error={}
 :do { add list=RS_ASN range=48580 } on-error={}

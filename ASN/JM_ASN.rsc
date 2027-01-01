@@ -1,5 +1,5 @@
 # ASN Information in JM.
-# Last Updated: UTC 2026-12-31 04:35:05
+# Last Updated: UTC 2027-01-01 04:50:40
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading JM ASN list"
@@ -10,7 +10,7 @@
 :do { add list=JM_ASN range=22306 } on-error={}
 :do { add list=JM_ASN range=3586 } on-error={}
 :do { add list=JM_ASN range=18505 } on-error={}
-:do { add list=JM_ASN range=11580 } on-error={}
 :do { add list=JM_ASN range=10292 } on-error={}
 :do { add list=JM_ASN range=63094 } on-error={}
 :do { add list=JM_ASN range=40143 } on-error={}
+:do { add list=JM_ASN range=11580 } on-error={}

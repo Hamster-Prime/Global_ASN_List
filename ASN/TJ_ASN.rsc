@@ -1,12 +1,12 @@
 # ASN Information in TJ.
-# Last Updated: UTC 2026-12-31 04:34:18
+# Last Updated: UTC 2027-01-01 04:49:58
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading TJ ASN list"
 /routing filter num-list
 :do { add list=TJ_ASN range=51346 } on-error={}
-:do { add list=TJ_ASN range=208592 } on-error={}
 :do { add list=TJ_ASN range=43197 } on-error={}
+:do { add list=TJ_ASN range=208592 } on-error={}
 :do { add list=TJ_ASN range=24722 } on-error={}
 :do { add list=TJ_ASN range=205507 } on-error={}
 :do { add list=TJ_ASN range=47139 } on-error={}

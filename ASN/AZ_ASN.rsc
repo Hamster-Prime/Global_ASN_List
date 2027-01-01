@@ -1,5 +1,5 @@
 # ASN Information in AZ.
-# Last Updated: UTC 2026-12-31 04:34:22
+# Last Updated: UTC 2027-01-01 04:50:01
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading AZ ASN list"
@@ -27,6 +27,7 @@
 :do { add list=AZ_ASN range=31721 } on-error={}
 :do { add list=AZ_ASN range=29584 } on-error={}
 :do { add list=AZ_ASN range=218658 } on-error={}
+:do { add list=AZ_ASN range=218346 } on-error={}
 :do { add list=AZ_ASN range=218079 } on-error={}
 :do { add list=AZ_ASN range=215800 } on-error={}
 :do { add list=AZ_ASN range=214990 } on-error={}
@@ -68,7 +69,6 @@
 :do { add list=AZ_ASN range=219159 } on-error={}
 :do { add list=AZ_ASN range=218787 } on-error={}
 :do { add list=AZ_ASN range=218650 } on-error={}
-:do { add list=AZ_ASN range=218346 } on-error={}
 :do { add list=AZ_ASN range=218237 } on-error={}
 :do { add list=AZ_ASN range=217951 } on-error={}
 :do { add list=AZ_ASN range=216259 } on-error={}

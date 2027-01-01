@@ -1,5 +1,5 @@
 # ASN Information in SK.
-# Last Updated: UTC 2026-12-31 04:33:38
+# Last Updated: UTC 2027-01-01 04:49:24
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SK ASN list"
@@ -67,7 +67,9 @@
 :do { add list=SK_ASN range=56572 } on-error={}
 :do { add list=SK_ASN range=51653 } on-error={}
 :do { add list=SK_ASN range=49798 } on-error={}
+:do { add list=SK_ASN range=49117 } on-error={}
 :do { add list=SK_ASN range=44234 } on-error={}
+:do { add list=SK_ASN range=41591 } on-error={}
 :do { add list=SK_ASN range=39574 } on-error={}
 :do { add list=SK_ASN range=30898 } on-error={}
 :do { add list=SK_ASN range=201924 } on-error={}
@@ -77,12 +79,10 @@
 :do { add list=SK_ASN range=56955 } on-error={}
 :do { add list=SK_ASN range=50242 } on-error={}
 :do { add list=SK_ASN range=49460 } on-error={}
-:do { add list=SK_ASN range=49117 } on-error={}
 :do { add list=SK_ASN range=48473 } on-error={}
 :do { add list=SK_ASN range=48304 } on-error={}
 :do { add list=SK_ASN range=48133 } on-error={}
 :do { add list=SK_ASN range=47483 } on-error={}
-:do { add list=SK_ASN range=41591 } on-error={}
 :do { add list=SK_ASN range=35493 } on-error={}
 :do { add list=SK_ASN range=34521 } on-error={}
 :do { add list=SK_ASN range=34443 } on-error={}

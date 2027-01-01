@@ -1,5 +1,5 @@
 # ASN Information in CR.
-# Last Updated: UTC 2026-12-31 04:35:00
+# Last Updated: UTC 2027-01-01 04:50:35
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CR ASN list"
@@ -9,12 +9,12 @@
 :do { add list=CR_ASN range=262197 } on-error={}
 :do { add list=CR_ASN range=52263 } on-error={}
 :do { add list=CR_ASN range=11830 } on-error={}
-:do { add list=CR_ASN range=52423 } on-error={}
 :do { add list=CR_ASN range=263779 } on-error={}
+:do { add list=CR_ASN range=52423 } on-error={}
 :do { add list=CR_ASN range=3790 } on-error={}
 :do { add list=CR_ASN range=28110 } on-error={}
-:do { add list=CR_ASN range=266853 } on-error={}
 :do { add list=CR_ASN range=262202 } on-error={}
+:do { add list=CR_ASN range=266853 } on-error={}
 :do { add list=CR_ASN range=52228 } on-error={}
 :do { add list=CR_ASN range=263785 } on-error={}
 :do { add list=CR_ASN range=28317 } on-error={}
@@ -23,7 +23,6 @@
 :do { add list=CR_ASN range=274032 } on-error={}
 :do { add list=CR_ASN range=263713 } on-error={}
 :do { add list=CR_ASN range=263248 } on-error={}
-:do { add list=CR_ASN range=262171 } on-error={}
 :do { add list=CR_ASN range=28086 } on-error={}
 :do { add list=CR_ASN range=28050 } on-error={}
 :do { add list=CR_ASN range=27876 } on-error={}
@@ -45,6 +44,7 @@
 :do { add list=CR_ASN range=266665 } on-error={}
 :do { add list=CR_ASN range=263232 } on-error={}
 :do { add list=CR_ASN range=262241 } on-error={}
+:do { add list=CR_ASN range=262171 } on-error={}
 :do { add list=CR_ASN range=262145 } on-error={}
 :do { add list=CR_ASN range=61462 } on-error={}
 :do { add list=CR_ASN range=52463 } on-error={}

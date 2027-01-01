@@ -1,5 +1,5 @@
 # ASN Information in FR.
-# Last Updated: UTC 2026-12-31 04:32:58
+# Last Updated: UTC 2027-01-01 04:48:51
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading FR ASN list"

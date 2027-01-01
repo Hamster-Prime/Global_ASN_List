@@ -1,5 +1,5 @@
 # ASN Information in BT.
-# Last Updated: UTC 2026-12-31 04:32:54
+# Last Updated: UTC 2027-01-01 04:48:48
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading BT ASN list"

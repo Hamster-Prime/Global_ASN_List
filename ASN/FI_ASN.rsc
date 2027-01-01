@@ -1,5 +1,5 @@
 # ASN Information in FI.
-# Last Updated: UTC 2026-12-31 04:33:18
+# Last Updated: UTC 2027-01-01 04:49:08
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading FI ASN list"
@@ -9,7 +9,6 @@
 :do { add list=FI_ASN range=202053 } on-error={}
 :do { add list=FI_ASN range=1248 } on-error={}
 :do { add list=FI_ASN range=47605 } on-error={}
-:do { add list=FI_ASN range=214809 } on-error={}
 :do { add list=FI_ASN range=212386 } on-error={}
 :do { add list=FI_ASN range=198020 } on-error={}
 :do { add list=FI_ASN range=39699 } on-error={}
@@ -19,6 +18,7 @@
 :do { add list=FI_ASN range=1301 } on-error={}
 :do { add list=FI_ASN range=1759 } on-error={}
 :do { add list=FI_ASN range=215605 } on-error={}
+:do { add list=FI_ASN range=214809 } on-error={}
 :do { add list=FI_ASN range=719 } on-error={}
 :do { add list=FI_ASN range=16302 } on-error={}
 :do { add list=FI_ASN range=3238 } on-error={}
@@ -58,7 +58,6 @@
 :do { add list=FI_ASN range=200656 } on-error={}
 :do { add list=FI_ASN range=8145 } on-error={}
 :do { add list=FI_ASN range=62254 } on-error={}
-:do { add list=FI_ASN range=62194 } on-error={}
 :do { add list=FI_ASN range=57692 } on-error={}
 :do { add list=FI_ASN range=57066 } on-error={}
 :do { add list=FI_ASN range=5411 } on-error={}
@@ -83,6 +82,7 @@
 :do { add list=FI_ASN range=8983 } on-error={}
 :do { add list=FI_ASN range=6793 } on-error={}
 :do { add list=FI_ASN range=62357 } on-error={}
+:do { add list=FI_ASN range=62194 } on-error={}
 :do { add list=FI_ASN range=61395 } on-error={}
 :do { add list=FI_ASN range=61340 } on-error={}
 :do { add list=FI_ASN range=61074 } on-error={}

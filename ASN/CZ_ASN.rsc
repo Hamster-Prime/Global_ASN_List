@@ -1,5 +1,5 @@
 # ASN Information in CZ.
-# Last Updated: UTC 2026-12-31 04:33:22
+# Last Updated: UTC 2027-01-01 04:49:11
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CZ ASN list"
@@ -30,11 +30,11 @@
 :do { add list=CZ_ASN range=15935 } on-error={}
 :do { add list=CZ_ASN range=60606 } on-error={}
 :do { add list=CZ_ASN range=24971 } on-error={}
+:do { add list=CZ_ASN range=207187 } on-error={}
 :do { add list=CZ_ASN range=8251 } on-error={}
 :do { add list=CZ_ASN range=209810 } on-error={}
 :do { add list=CZ_ASN range=203072 } on-error={}
 :do { add list=CZ_ASN range=30764 } on-error={}
-:do { add list=CZ_ASN range=207187 } on-error={}
 :do { add list=CZ_ASN range=35236 } on-error={}
 :do { add list=CZ_ASN range=44002 } on-error={}
 :do { add list=CZ_ASN range=43709 } on-error={}
@@ -188,6 +188,8 @@
 :do { add list=CZ_ASN range=34819 } on-error={}
 :do { add list=CZ_ASN range=34222 } on-error={}
 :do { add list=CZ_ASN range=34049 } on-error={}
+:do { add list=CZ_ASN range=30738 } on-error={}
+:do { add list=CZ_ASN range=218913 } on-error={}
 :do { add list=CZ_ASN range=212975 } on-error={}
 :do { add list=CZ_ASN range=212453 } on-error={}
 :do { add list=CZ_ASN range=21241 } on-error={}
@@ -256,9 +258,7 @@
 :do { add list=CZ_ASN range=35096 } on-error={}
 :do { add list=CZ_ASN range=34475 } on-error={}
 :do { add list=CZ_ASN range=31461 } on-error={}
-:do { add list=CZ_ASN range=30738 } on-error={}
 :do { add list=CZ_ASN range=25321 } on-error={}
-:do { add list=CZ_ASN range=218913 } on-error={}
 :do { add list=CZ_ASN range=218484 } on-error={}
 :do { add list=CZ_ASN range=216450 } on-error={}
 :do { add list=CZ_ASN range=215602 } on-error={}
