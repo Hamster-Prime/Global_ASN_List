@@ -1,5 +1,5 @@
 # ASN Information in ZA.
-# Last Updated: UTC 2027-01-01 04:50:53
+# Last Updated: UTC 2027-01-02 04:19:34
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading ZA ASN list"

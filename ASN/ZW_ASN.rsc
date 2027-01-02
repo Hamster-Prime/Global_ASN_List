@@ -1,5 +1,5 @@
 # ASN Information in ZW.
-# Last Updated: UTC 2027-01-01 04:51:01
+# Last Updated: UTC 2027-01-02 04:19:47
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading ZW ASN list"

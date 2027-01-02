@@ -1,5 +1,5 @@
 # ASN Information in CY.
-# Last Updated: UTC 2027-01-01 04:49:34
+# Last Updated: UTC 2027-01-02 04:18:02
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CY ASN list"
@@ -28,17 +28,17 @@
 :do { add list=CY_ASN range=209231 } on-error={}
 :do { add list=CY_ASN range=203690 } on-error={}
 :do { add list=CY_ASN range=196736 } on-error={}
-:do { add list=CY_ASN range=44559 } on-error={}
 :do { add list=CY_ASN range=218354 } on-error={}
 :do { add list=CY_ASN range=214273 } on-error={}
 :do { add list=CY_ASN range=211072 } on-error={}
 :do { add list=CY_ASN range=209625 } on-error={}
 :do { add list=CY_ASN range=204343 } on-error={}
-:do { add list=CY_ASN range=197648 } on-error={}
+:do { add list=CY_ASN range=44559 } on-error={}
 :do { add list=CY_ASN range=214124 } on-error={}
 :do { add list=CY_ASN range=203316 } on-error={}
 :do { add list=CY_ASN range=203206 } on-error={}
 :do { add list=CY_ASN range=200367 } on-error={}
+:do { add list=CY_ASN range=197648 } on-error={}
 :do { add list=CY_ASN range=51351 } on-error={}
 :do { add list=CY_ASN range=49921 } on-error={}
 :do { add list=CY_ASN range=3268 } on-error={}
@@ -57,7 +57,6 @@
 :do { add list=CY_ASN range=199631 } on-error={}
 :do { add list=CY_ASN range=198461 } on-error={}
 :do { add list=CY_ASN range=198268 } on-error={}
-:do { add list=CY_ASN range=197646 } on-error={}
 :do { add list=CY_ASN range=15504 } on-error={}
 :do { add list=CY_ASN range=60590 } on-error={}
 :do { add list=CY_ASN range=51228 } on-error={}
@@ -89,11 +88,9 @@
 :do { add list=CY_ASN range=201812 } on-error={}
 :do { add list=CY_ASN range=200649 } on-error={}
 :do { add list=CY_ASN range=200445 } on-error={}
-:do { add list=CY_ASN range=200173 } on-error={}
 :do { add list=CY_ASN range=200055 } on-error={}
 :do { add list=CY_ASN range=198943 } on-error={}
 :do { add list=CY_ASN range=198858 } on-error={}
-:do { add list=CY_ASN range=198486 } on-error={}
 :do { add list=CY_ASN range=8639 } on-error={}
 :do { add list=CY_ASN range=62187 } on-error={}
 :do { add list=CY_ASN range=61170 } on-error={}
@@ -135,12 +132,15 @@
 :do { add list=CY_ASN range=203946 } on-error={}
 :do { add list=CY_ASN range=203872 } on-error={}
 :do { add list=CY_ASN range=203663 } on-error={}
+:do { add list=CY_ASN range=200173 } on-error={}
 :do { add list=CY_ASN range=199206 } on-error={}
 :do { add list=CY_ASN range=199053 } on-error={}
+:do { add list=CY_ASN range=198486 } on-error={}
 :do { add list=CY_ASN range=198336 } on-error={}
 :do { add list=CY_ASN range=198065 } on-error={}
 :do { add list=CY_ASN range=197785 } on-error={}
 :do { add list=CY_ASN range=197675 } on-error={}
+:do { add list=CY_ASN range=197646 } on-error={}
 :do { add list=CY_ASN range=196992 } on-error={}
 :do { add list=CY_ASN range=196984 } on-error={}
 :do { add list=CY_ASN range=16229 } on-error={}

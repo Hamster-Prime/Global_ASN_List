@@ -1,5 +1,5 @@
 # ASN Information in KZ.
-# Last Updated: UTC 2027-01-01 04:49:54
+# Last Updated: UTC 2027-01-02 04:18:26
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading KZ ASN list"
@@ -20,8 +20,8 @@
 :do { add list=KZ_ASN range=198803 } on-error={}
 :do { add list=KZ_ASN range=48716 } on-error={}
 :do { add list=KZ_ASN range=39824 } on-error={}
-:do { add list=KZ_ASN range=60757 } on-error={}
 :do { add list=KZ_ASN range=58172 } on-error={}
+:do { add list=KZ_ASN range=60757 } on-error={}
 :do { add list=KZ_ASN range=50107 } on-error={}
 :do { add list=KZ_ASN range=43370 } on-error={}
 :do { add list=KZ_ASN range=197686 } on-error={}
@@ -30,8 +30,8 @@
 :do { add list=KZ_ASN range=48503 } on-error={}
 :do { add list=KZ_ASN range=41007 } on-error={}
 :do { add list=KZ_ASN range=207446 } on-error={}
-:do { add list=KZ_ASN range=206768 } on-error={}
 :do { add list=KZ_ASN range=50482 } on-error={}
+:do { add list=KZ_ASN range=206768 } on-error={}
 :do { add list=KZ_ASN range=202293 } on-error={}
 :do { add list=KZ_ASN range=198084 } on-error={}
 :do { add list=KZ_ASN range=51878 } on-error={}
@@ -56,7 +56,9 @@
 :do { add list=KZ_ASN range=57008 } on-error={}
 :do { add list=KZ_ASN range=43606 } on-error={}
 :do { add list=KZ_ASN range=41124 } on-error={}
-:do { add list=KZ_ASN range=25534 } on-error={}
+:do { add list=KZ_ASN range=25548 } on-error={}
+:do { add list=KZ_ASN range=218421 } on-error={}
+:do { add list=KZ_ASN range=216150 } on-error={}
 :do { add list=KZ_ASN range=212999 } on-error={}
 :do { add list=KZ_ASN range=212940 } on-error={}
 :do { add list=KZ_ASN range=206528 } on-error={}
@@ -65,13 +67,14 @@
 :do { add list=KZ_ASN range=60708 } on-error={}
 :do { add list=KZ_ASN range=57013 } on-error={}
 :do { add list=KZ_ASN range=51833 } on-error={}
+:do { add list=KZ_ASN range=49089 } on-error={}
 :do { add list=KZ_ASN range=44173 } on-error={}
 :do { add list=KZ_ASN range=43601 } on-error={}
 :do { add list=KZ_ASN range=43215 } on-error={}
 :do { add list=KZ_ASN range=42770 } on-error={}
 :do { add list=KZ_ASN range=42447 } on-error={}
 :do { add list=KZ_ASN range=35566 } on-error={}
-:do { add list=KZ_ASN range=31525 } on-error={}
+:do { add list=KZ_ASN range=25534 } on-error={}
 :do { add list=KZ_ASN range=214830 } on-error={}
 :do { add list=KZ_ASN range=214789 } on-error={}
 :do { add list=KZ_ASN range=214748 } on-error={}
@@ -92,20 +95,17 @@
 :do { add list=KZ_ASN range=60286 } on-error={}
 :do { add list=KZ_ASN range=58033 } on-error={}
 :do { add list=KZ_ASN range=51340 } on-error={}
-:do { add list=KZ_ASN range=49089 } on-error={}
 :do { add list=KZ_ASN range=48502 } on-error={}
 :do { add list=KZ_ASN range=48007 } on-error={}
 :do { add list=KZ_ASN range=44877 } on-error={}
 :do { add list=KZ_ASN range=43999 } on-error={}
 :do { add list=KZ_ASN range=43934 } on-error={}
-:do { add list=KZ_ASN range=41800 } on-error={}
 :do { add list=KZ_ASN range=41419 } on-error={}
 :do { add list=KZ_ASN range=41371 } on-error={}
 :do { add list=KZ_ASN range=41284 } on-error={}
 :do { add list=KZ_ASN range=33878 } on-error={}
-:do { add list=KZ_ASN range=25548 } on-error={}
+:do { add list=KZ_ASN range=31525 } on-error={}
 :do { add list=KZ_ASN range=219138 } on-error={}
-:do { add list=KZ_ASN range=218421 } on-error={}
 :do { add list=KZ_ASN range=218184 } on-error={}
 :do { add list=KZ_ASN range=217886 } on-error={}
 :do { add list=KZ_ASN range=216384 } on-error={}
@@ -159,6 +159,7 @@
 :do { add list=KZ_ASN range=50386 } on-error={}
 :do { add list=KZ_ASN range=49393 } on-error={}
 :do { add list=KZ_ASN range=48450 } on-error={}
+:do { add list=KZ_ASN range=41800 } on-error={}
 :do { add list=KZ_ASN range=41413 } on-error={}
 :do { add list=KZ_ASN range=39510 } on-error={}
 :do { add list=KZ_ASN range=39433 } on-error={}
@@ -188,7 +189,6 @@
 :do { add list=KZ_ASN range=217675 } on-error={}
 :do { add list=KZ_ASN range=216473 } on-error={}
 :do { add list=KZ_ASN range=216202 } on-error={}
-:do { add list=KZ_ASN range=216150 } on-error={}
 :do { add list=KZ_ASN range=216136 } on-error={}
 :do { add list=KZ_ASN range=215947 } on-error={}
 :do { add list=KZ_ASN range=215802 } on-error={}

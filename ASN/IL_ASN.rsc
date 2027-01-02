@@ -1,5 +1,5 @@
 # ASN Information in IL.
-# Last Updated: UTC 2027-01-01 04:49:46
+# Last Updated: UTC 2027-01-02 04:18:16
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading IL ASN list"

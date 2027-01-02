@@ -1,5 +1,5 @@
 # ASN Information in LU.
-# Last Updated: UTC 2027-01-01 04:49:01
+# Last Updated: UTC 2027-01-02 04:17:21
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LU ASN list"
@@ -20,7 +20,6 @@
 :do { add list=LU_ASN range=44295 } on-error={}
 :do { add list=LU_ASN range=197692 } on-error={}
 :do { add list=LU_ASN range=200129 } on-error={}
-:do { add list=LU_ASN range=213216 } on-error={}
 :do { add list=LU_ASN range=60391 } on-error={}
 :do { add list=LU_ASN range=206610 } on-error={}
 :do { add list=LU_ASN range=25273 } on-error={}
@@ -32,6 +31,7 @@
 :do { add list=LU_ASN range=204025 } on-error={}
 :do { add list=LU_ASN range=50754 } on-error={}
 :do { add list=LU_ASN range=214418 } on-error={}
+:do { add list=LU_ASN range=213216 } on-error={}
 :do { add list=LU_ASN range=198095 } on-error={}
 :do { add list=LU_ASN range=197869 } on-error={}
 :do { add list=LU_ASN range=47944 } on-error={}
@@ -54,7 +54,6 @@
 :do { add list=LU_ASN range=210103 } on-error={}
 :do { add list=LU_ASN range=209333 } on-error={}
 :do { add list=LU_ASN range=61327 } on-error={}
-:do { add list=LU_ASN range=211093 } on-error={}
 :do { add list=LU_ASN range=20501 } on-error={}
 :do { add list=LU_ASN range=200331 } on-error={}
 :do { add list=LU_ASN range=15814 } on-error={}
@@ -76,6 +75,7 @@
 :do { add list=LU_ASN range=213785 } on-error={}
 :do { add list=LU_ASN range=212218 } on-error={}
 :do { add list=LU_ASN range=211435 } on-error={}
+:do { add list=LU_ASN range=211093 } on-error={}
 :do { add list=LU_ASN range=210559 } on-error={}
 :do { add list=LU_ASN range=210145 } on-error={}
 :do { add list=LU_ASN range=206504 } on-error={}

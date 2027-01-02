@@ -1,5 +1,5 @@
 # ASN Information in AE.
-# Last Updated: UTC 2027-01-01 04:49:38
+# Last Updated: UTC 2027-01-02 04:18:07
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading AE ASN list"
@@ -13,8 +13,8 @@
 :do { add list=AE_ASN range=36231 } on-error={}
 :do { add list=AE_ASN range=49813 } on-error={}
 :do { add list=AE_ASN range=57187 } on-error={}
-:do { add list=AE_ASN range=51247 } on-error={}
 :do { add list=AE_ASN range=215730 } on-error={}
+:do { add list=AE_ASN range=51247 } on-error={}
 :do { add list=AE_ASN range=200851 } on-error={}
 :do { add list=AE_ASN range=216071 } on-error={}
 :do { add list=AE_ASN range=218764 } on-error={}

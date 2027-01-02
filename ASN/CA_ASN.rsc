@@ -1,5 +1,5 @@
 # ASN Information in CA.
-# Last Updated: UTC 2027-01-01 04:50:14
+# Last Updated: UTC 2027-01-02 04:18:50
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CA ASN list"

@@ -1,5 +1,5 @@
 # ASN Information in HK.
-# Last Updated: UTC 2027-01-01 04:48:21
+# Last Updated: UTC 2027-01-02 04:16:32
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading HK ASN list"

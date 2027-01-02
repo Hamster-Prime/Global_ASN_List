@@ -1,5 +1,5 @@
 # ASN Information in UY.
-# Last Updated: UTC 2027-01-01 04:50:29
+# Last Updated: UTC 2027-01-02 04:19:06
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading UY ASN list"

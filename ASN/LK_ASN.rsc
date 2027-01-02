@@ -1,5 +1,5 @@
 # ASN Information in LK.
-# Last Updated: UTC 2027-01-01 04:48:46
+# Last Updated: UTC 2027-01-02 04:17:02
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading LK ASN list"
@@ -21,6 +21,7 @@
 :do { add list=LK_ASN range=136934 } on-error={}
 :do { add list=LK_ASN range=133051 } on-error={}
 :do { add list=LK_ASN range=132124 } on-error={}
+:do { add list=LK_ASN range=45338 } on-error={}
 :do { add list=LK_ASN range=217984 } on-error={}
 :do { add list=LK_ASN range=17904 } on-error={}
 :do { add list=LK_ASN range=153563 } on-error={}

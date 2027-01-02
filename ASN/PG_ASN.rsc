@@ -1,5 +1,5 @@
 # ASN Information in PG.
-# Last Updated: UTC 2027-01-01 04:50:05
+# Last Updated: UTC 2027-01-02 04:18:39
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading PG ASN list"
@@ -14,6 +14,7 @@
 :do { add list=PG_ASN range=152655 } on-error={}
 :do { add list=PG_ASN range=147024 } on-error={}
 :do { add list=PG_ASN range=146949 } on-error={}
+:do { add list=PG_ASN range=138506 } on-error={}
 :do { add list=PG_ASN range=134151 } on-error={}
 :do { add list=PG_ASN range=132786 } on-error={}
 :do { add list=PG_ASN range=38009 } on-error={}
@@ -26,7 +27,6 @@
 :do { add list=PG_ASN range=140665 } on-error={}
 :do { add list=PG_ASN range=139778 } on-error={}
 :do { add list=PG_ASN range=138902 } on-error={}
-:do { add list=PG_ASN range=138506 } on-error={}
 :do { add list=PG_ASN range=137054 } on-error={}
 :do { add list=PG_ASN range=136940 } on-error={}
 :do { add list=PG_ASN range=136802 } on-error={}

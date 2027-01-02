@@ -1,5 +1,5 @@
 # ASN Information in TH.
-# Last Updated: UTC 2027-01-01 04:48:29
+# Last Updated: UTC 2027-01-02 04:16:42
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading TH ASN list"

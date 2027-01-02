@@ -1,5 +1,5 @@
 # ASN Information in NP.
-# Last Updated: UTC 2027-01-01 04:48:47
+# Last Updated: UTC 2027-01-02 04:17:03
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading NP ASN list"
@@ -38,7 +38,6 @@
 :do { add list=NP_ASN range=58433 } on-error={}
 :do { add list=NP_ASN range=55427 } on-error={}
 :do { add list=NP_ASN range=45845 } on-error={}
-:do { add list=NP_ASN range=45170 } on-error={}
 :do { add list=NP_ASN range=24504 } on-error={}
 :do { add list=NP_ASN range=23647 } on-error={}
 :do { add list=NP_ASN range=154542 } on-error={}
@@ -98,6 +97,7 @@
 :do { add list=NP_ASN range=131341 } on-error={}
 :do { add list=NP_ASN range=56196 } on-error={}
 :do { add list=NP_ASN range=45424 } on-error={}
+:do { add list=NP_ASN range=45170 } on-error={}
 :do { add list=NP_ASN range=23672 } on-error={}
 :do { add list=NP_ASN range=17412 } on-error={}
 :do { add list=NP_ASN range=155227 } on-error={}

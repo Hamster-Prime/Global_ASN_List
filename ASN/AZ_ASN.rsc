@@ -1,5 +1,5 @@
 # ASN Information in AZ.
-# Last Updated: UTC 2027-01-01 04:50:01
+# Last Updated: UTC 2027-01-02 04:18:35
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading AZ ASN list"
@@ -23,7 +23,6 @@
 :do { add list=AZ_ASN range=215284 } on-error={}
 :do { add list=AZ_ASN range=57293 } on-error={}
 :do { add list=AZ_ASN range=39232 } on-error={}
-:do { add list=AZ_ASN range=34876 } on-error={}
 :do { add list=AZ_ASN range=31721 } on-error={}
 :do { add list=AZ_ASN range=29584 } on-error={}
 :do { add list=AZ_ASN range=218658 } on-error={}
@@ -32,7 +31,6 @@
 :do { add list=AZ_ASN range=215800 } on-error={}
 :do { add list=AZ_ASN range=214990 } on-error={}
 :do { add list=AZ_ASN range=213379 } on-error={}
-:do { add list=AZ_ASN range=211995 } on-error={}
 :do { add list=AZ_ASN range=211937 } on-error={}
 :do { add list=AZ_ASN range=210665 } on-error={}
 :do { add list=AZ_ASN range=210293 } on-error={}
@@ -62,6 +60,7 @@
 :do { add list=AZ_ASN range=42779 } on-error={}
 :do { add list=AZ_ASN range=41997 } on-error={}
 :do { add list=AZ_ASN range=39280 } on-error={}
+:do { add list=AZ_ASN range=34876 } on-error={}
 :do { add list=AZ_ASN range=219485 } on-error={}
 :do { add list=AZ_ASN range=219343 } on-error={}
 :do { add list=AZ_ASN range=219323 } on-error={}
@@ -86,6 +85,7 @@
 :do { add list=AZ_ASN range=213398 } on-error={}
 :do { add list=AZ_ASN range=213328 } on-error={}
 :do { add list=AZ_ASN range=213139 } on-error={}
+:do { add list=AZ_ASN range=211995 } on-error={}
 :do { add list=AZ_ASN range=211790 } on-error={}
 :do { add list=AZ_ASN range=211143 } on-error={}
 :do { add list=AZ_ASN range=210260 } on-error={}

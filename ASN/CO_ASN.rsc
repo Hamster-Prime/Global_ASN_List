@@ -1,5 +1,5 @@
 # ASN Information in CO.
-# Last Updated: UTC 2027-01-01 04:50:22
+# Last Updated: UTC 2027-01-02 04:18:58
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading CO ASN list"

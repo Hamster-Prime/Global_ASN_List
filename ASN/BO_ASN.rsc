@@ -1,17 +1,17 @@
 # ASN Information in BO.
-# Last Updated: UTC 2027-01-01 04:50:27
+# Last Updated: UTC 2027-01-02 04:19:03
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading BO ASN list"
 /routing filter num-list
 :do { add list=BO_ASN range=6568 } on-error={}
 :do { add list=BO_ASN range=25620 } on-error={}
-:do { add list=BO_ASN range=275069 } on-error={}
 :do { add list=BO_ASN range=264855 } on-error={}
+:do { add list=BO_ASN range=275069 } on-error={}
 :do { add list=BO_ASN range=27882 } on-error={}
 :do { add list=BO_ASN range=22541 } on-error={}
-:do { add list=BO_ASN range=26210 } on-error={}
 :do { add list=BO_ASN range=263242 } on-error={}
+:do { add list=BO_ASN range=26210 } on-error={}
 :do { add list=BO_ASN range=27839 } on-error={}
 :do { add list=BO_ASN range=267685 } on-error={}
 :do { add list=BO_ASN range=272913 } on-error={}
@@ -29,9 +29,7 @@
 :do { add list=BO_ASN range=265779 } on-error={}
 :do { add list=BO_ASN range=264789 } on-error={}
 :do { add list=BO_ASN range=264690 } on-error={}
-:do { add list=BO_ASN range=61458 } on-error={}
 :do { add list=BO_ASN range=52499 } on-error={}
-:do { add list=BO_ASN range=52495 } on-error={}
 :do { add list=BO_ASN range=52355 } on-error={}
 :do { add list=BO_ASN range=27828 } on-error={}
 :do { add list=BO_ASN range=274273 } on-error={}
@@ -48,6 +46,8 @@
 :do { add list=BO_ASN range=204655 } on-error={}
 :do { add list=BO_ASN range=64119 } on-error={}
 :do { add list=BO_ASN range=61475 } on-error={}
+:do { add list=BO_ASN range=61458 } on-error={}
+:do { add list=BO_ASN range=52495 } on-error={}
 :do { add list=BO_ASN range=28024 } on-error={}
 :do { add list=BO_ASN range=273984 } on-error={}
 :do { add list=BO_ASN range=272840 } on-error={}

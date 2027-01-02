@@ -1,5 +1,5 @@
 # ASN Information in SI.
-# Last Updated: UTC 2027-01-01 04:49:23
+# Last Updated: UTC 2027-01-02 04:17:49
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SI ASN list"
@@ -31,10 +31,10 @@
 :do { add list=SI_ASN range=60435 } on-error={}
 :do { add list=SI_ASN range=49402 } on-error={}
 :do { add list=SI_ASN range=203618 } on-error={}
+:do { add list=SI_ASN range=203466 } on-error={}
 :do { add list=SI_ASN range=47917 } on-error={}
 :do { add list=SI_ASN range=43462 } on-error={}
 :do { add list=SI_ASN range=35471 } on-error={}
-:do { add list=SI_ASN range=203466 } on-error={}
 :do { add list=SI_ASN range=197579 } on-error={}
 :do { add list=SI_ASN range=60973 } on-error={}
 :do { add list=SI_ASN range=50815 } on-error={}
@@ -44,6 +44,7 @@
 :do { add list=SI_ASN range=44073 } on-error={}
 :do { add list=SI_ASN range=41828 } on-error={}
 :do { add list=SI_ASN range=39387 } on-error={}
+:do { add list=SI_ASN range=29051 } on-error={}
 :do { add list=SI_ASN range=24629 } on-error={}
 :do { add list=SI_ASN range=207774 } on-error={}
 :do { add list=SI_ASN range=201395 } on-error={}
@@ -96,7 +97,6 @@
 :do { add list=SI_ASN range=42700 } on-error={}
 :do { add list=SI_ASN range=41970 } on-error={}
 :do { add list=SI_ASN range=41916 } on-error={}
-:do { add list=SI_ASN range=41716 } on-error={}
 :do { add list=SI_ASN range=41640 } on-error={}
 :do { add list=SI_ASN range=41582 } on-error={}
 :do { add list=SI_ASN range=41505 } on-error={}
@@ -112,10 +112,8 @@
 :do { add list=SI_ASN range=31687 } on-error={}
 :do { add list=SI_ASN range=31060 } on-error={}
 :do { add list=SI_ASN range=29374 } on-error={}
-:do { add list=SI_ASN range=29051 } on-error={}
 :do { add list=SI_ASN range=29015 } on-error={}
 :do { add list=SI_ASN range=28985 } on-error={}
-:do { add list=SI_ASN range=28984 } on-error={}
 :do { add list=SI_ASN range=28951 } on-error={}
 :do { add list=SI_ASN range=28850 } on-error={}
 :do { add list=SI_ASN range=25541 } on-error={}
@@ -218,6 +216,7 @@
 :do { add list=SI_ASN range=43034 } on-error={}
 :do { add list=SI_ASN range=42681 } on-error={}
 :do { add list=SI_ASN range=42273 } on-error={}
+:do { add list=SI_ASN range=41716 } on-error={}
 :do { add list=SI_ASN range=41630 } on-error={}
 :do { add list=SI_ASN range=41543 } on-error={}
 :do { add list=SI_ASN range=41104 } on-error={}
@@ -234,6 +233,7 @@
 :do { add list=SI_ASN range=29276 } on-error={}
 :do { add list=SI_ASN range=29273 } on-error={}
 :do { add list=SI_ASN range=29121 } on-error={}
+:do { add list=SI_ASN range=28984 } on-error={}
 :do { add list=SI_ASN range=28933 } on-error={}
 :do { add list=SI_ASN range=25499 } on-error={}
 :do { add list=SI_ASN range=25059 } on-error={}

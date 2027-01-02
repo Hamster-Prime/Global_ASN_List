@@ -1,16 +1,16 @@
 # ASN Information in SV.
-# Last Updated: UTC 2027-01-01 04:50:32
+# Last Updated: UTC 2027-01-02 04:19:10
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading SV ASN list"
 /routing filter num-list
 :do { add list=SV_ASN range=264635 } on-error={}
-:do { add list=SV_ASN range=265780 } on-error={}
 :do { add list=SV_ASN range=263783 } on-error={}
 :do { add list=SV_ASN range=16592 } on-error={}
 :do { add list=SV_ASN range=27773 } on-error={}
 :do { add list=SV_ASN range=27708 } on-error={}
 :do { add list=SV_ASN range=269734 } on-error={}
+:do { add list=SV_ASN range=265780 } on-error={}
 :do { add list=SV_ASN range=262199 } on-error={}
 :do { add list=SV_ASN range=262179 } on-error={}
 :do { add list=SV_ASN range=16906 } on-error={}

@@ -1,5 +1,5 @@
 # ASN Information in UA.
-# Last Updated: UTC 2027-01-01 04:49:16
+# Last Updated: UTC 2027-01-02 04:17:40
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading UA ASN list"
@@ -1073,7 +1073,6 @@
 :do { add list=UA_ASN range=57270 } on-error={}
 :do { add list=UA_ASN range=57202 } on-error={}
 :do { add list=UA_ASN range=57167 } on-error={}
-:do { add list=UA_ASN range=57160 } on-error={}
 :do { add list=UA_ASN range=57100 } on-error={}
 :do { add list=UA_ASN range=57001 } on-error={}
 :do { add list=UA_ASN range=56907 } on-error={}

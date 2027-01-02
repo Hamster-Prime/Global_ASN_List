@@ -1,5 +1,5 @@
 # ASN Information in ZM.
-# Last Updated: UTC 2027-01-01 04:51:00
+# Last Updated: UTC 2027-01-02 04:19:43
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading ZM ASN list"

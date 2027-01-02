@@ -1,13 +1,13 @@
 # ASN Information in OM.
-# Last Updated: UTC 2027-01-01 04:49:43
+# Last Updated: UTC 2027-01-02 04:18:12
 # Made by ASN Fetcher Script, All rights reserved.
 
 /log info "Loading OM ASN list"
 /routing filter num-list
 :do { add list=OM_ASN range=50010 } on-error={}
 :do { add list=OM_ASN range=214982 } on-error={}
-:do { add list=OM_ASN range=212661 } on-error={}
 :do { add list=OM_ASN range=28885 } on-error={}
+:do { add list=OM_ASN range=212661 } on-error={}
 :do { add list=OM_ASN range=206350 } on-error={}
 :do { add list=OM_ASN range=204170 } on-error={}
 :do { add list=OM_ASN range=60680 } on-error={}
